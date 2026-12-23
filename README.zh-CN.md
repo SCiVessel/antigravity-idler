@@ -53,6 +53,14 @@ agy plugin install https://github.com/SCiVessel/antigravity-idler
 - **只是个游戏。** 里面的一切都不会碰你真实的 `AGENTS.md`、代码仓库或配置。
 - **切走就睡。** 面板藏起来时动画自动暂停。
 
+## 实机小剧场
+
+https://github.com/user-attachments/assets/e62bef7f-40cd-4c76-a32a-45760d00b61e
+
+<p align="center">
+  <sub><sub><sup>导演</sup> SCienceVessel &nbsp;·&nbsp; <sup>摄影指导</sup> GPT-Skydive &nbsp;·&nbsp; <sup>剪辑 · 友情出演</sup> Gemini-Neon</sub></sub>
+</p>
+
 <details>
 <summary>剧透（如果你实在不想自己慢慢点出来）</summary>
 

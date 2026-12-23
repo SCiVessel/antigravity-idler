@@ -53,6 +53,14 @@ Then enable or refresh `vibe-idle` under **Plugins → VIBE // IDLE**.
 - **Strictly a game.** Nothing inside touches your real `AGENTS.md`, repository, or settings.
 - **Sleeps when hidden.** Animations pause the moment you look away.
 
+## In action
+
+https://github.com/user-attachments/assets/e62bef7f-40cd-4c76-a32a-45760d00b61e
+
+<p align="center">
+  <sub><sub><sup>DIRECTED BY</sup> SCienceVessel &nbsp;·&nbsp; <sup>DIRECTOR OF PHOTOGRAPHY</sup> GPT-Skydive &nbsp;·&nbsp; <sup>EDITED BY &amp; SPECIAL APPEARANCE</sup> Gemini-Neon</sub></sub>
+</p>
+
 <details>
 <summary>Spoilers (if you'd rather not wait)</summary>
 
