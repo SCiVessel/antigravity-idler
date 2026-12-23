@@ -115,6 +115,12 @@ class TestMcpProtocolAndHooks(unittest.TestCase):
                     "method": "tools/call",
                     "params": {"name": "vibe_poll_state", "arguments": {}},
                 },
+                {
+                    "jsonrpc": "2.0",
+                    "id": 6,
+                    "method": "tools/call",
+                    "params": {"name": "open_vibe_idle", "arguments": {}},
+                },
             ]
             out, err = proc.communicate("\n".join(json.dumps(r) for r in reqs) + "\n", timeout=20)
             self.assertEqual(proc.returncode, 0, err)
@@ -141,6 +147,11 @@ class TestMcpProtocolAndHooks(unittest.TestCase):
 
             snap = resps[4]["result"]["structuredContent"]
             self.assertEqual(snap["progress"]["level"], 1)
+
+            open_summary = resps[5]["result"]["content"][0]["text"]
+            self.assertIn("Prompt Apprentice", open_summary)
+            self.assertNotIn("当前项目", open_summary)
+            self.assertNotIn("Active project", open_summary)
 
     def test_hook_outputs_zero_tokens_and_ignores_self_tools(self):
         with tempfile.TemporaryDirectory(prefix="vibe_hook_test_") as td:

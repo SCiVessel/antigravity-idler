@@ -362,11 +362,22 @@ def dispatch_request(msg):
             p = snap["progress"]
             idl = snap["idler"]
             proj = idl["activeProject"]
+            prog = snap.get("progression") or {}
+            lab_open = bool((prog.get("unlocked") or {}).get("lab"))
+            use_zh = str(p.get("lang") or "auto").lower() == "zh"
+            rank_label = p["rankZh"] if use_zh else p["rankEn"]
             ep_tag = f" · Epoch {p['epoch']}" if p["epoch"] > 0 else ""
+            if lab_open:
+                proj_part = (
+                    f" · 当前项目: {proj['nameZh']} ({proj['overallPct']}%)"
+                    if use_zh
+                    else f" · Active project: {proj['nameEn']} ({proj['overallPct']}%)"
+                )
+            else:
+                proj_part = ""
             summary = (
-                f"VIBE // IDLE v{SERVER_VERSION}{ep_tag} · {p['levelLabel']} {p['rank']} "
-                f"({p['exp']}/{p['expNeed']} EXP · ✦ {p['stars']}) · "
-                f"当前项目: {proj['nameZh']} ({proj['overallPct']}%)"
+                f"VIBE // IDLE v{SERVER_VERSION}{ep_tag} · {p['levelLabel']} {rank_label} "
+                f"({p['exp']}/{p['expNeed']} EXP · ✦ {p['stars']}){proj_part}"
             )
             return {"jsonrpc": "2.0", "id": msg_id, "result": tool_response(snap, summary)}
         if name == "vibe_poll_state":
