@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packName": "VIBE // IDLE Core Content Pack",
+  "packVersion": "0.1.0",
+  "description": "Pluggable JSON configuration for ranks, slow-burn balance, mechanics, progressive unlock milestones, elemental model themes, 16 frosted-glass delivery artifacts, agent tool mappings, academic/industry tracks, 24 realistic inbox events, 120 Vibe Cards, and 24 virtual MCP 3-piece synergy sets.",
+  "files": {
+    "ranks": "ranks.json",
+    "balance": "balance.json",
+    "progression": "progression.json",
+    "themes": "themes.json",
+    "artifacts": "artifacts.json",
+    "toolMapping": "tool_mapping.json",
+    "tracks": "tracks.json",
+    "inboxEvents": "inbox_events.json",
+    "agentsRules": "agents_rules.json",
+    "mcpSets": "mcp_sets.json"
+  },
+  "extraPacks": []
+}

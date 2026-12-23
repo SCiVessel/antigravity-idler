@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 2,
+  "description": "Pluggable progressive unlock schedule. Switch activePreset between 'marathon' (slow-burn companion default), 'standard', and 'fast', or override any stage threshold in content_overrides/*.json without touching code.",
+  "activePreset": "marathon",
+  "presets": {
+    "marathon": {
+      "shop": { "minLevel": 5 },
+      "advanced_upgrades": { "minLevel": 12 },
+      "lab": { "minLevel": 20, "minRealTools": 15 },
+      "inbox": { "minCompletedProjects": 1 },
+      "pipeline": { "minUnlockedTier": 2, "silent": true },
+      "agents_rules": { "minLevel": 35 },
+      "mcp_sets": { "minLevel": 50 },
+      "medals": { "minLevel": 70 }
+    },
+    "standard": {
+      "shop": { "minLevel": 3 },
+      "advanced_upgrades": { "minLevel": 7 },
+      "lab": { "minLevel": 12, "minRealTools": 5 },
+      "inbox": { "minCompletedProjects": 1 },
+      "pipeline": { "minUnlockedTier": 2, "silent": true },
+      "agents_rules": { "minLevel": 20 },
+      "mcp_sets": { "minLevel": 30 },
+      "medals": { "minLevel": 45 }
+    },
+    "fast": {
+      "shop": { "minLevel": 2 },
+      "advanced_upgrades": { "minLevel": 3 },
+      "lab": { "minLevel": 4, "minRealTools": 0 },
+      "inbox": { "minCompletedProjects": 1 },
+      "pipeline": { "minUnlockedTier": 2, "silent": true },
+      "agents_rules": { "minLevel": 6 },
+      "mcp_sets": { "minLevel": 8 },
+      "medals": { "minLevel": 12 }
+    }
+  },
+  "stages": [
+    {
+      "id": "shop",
+      "order": 1,
+      "icon": "✦",
+      "titleZh": "星芒工坊已开启",
+      "titleEn": "Starlight Workshop Unlocked",
+      "tipZh": "用攒下的星芒 ✦ 升级「折光」与「引力牵引场」，让每次 Agent 伴生掉落更丰厚。",
+      "tipEn": "Spend your collected ✦ stars on Refraction & Tractor Magnet to amplify every drop.",
+      "ctaZh": "打开工坊",
+      "ctaEn": "Open Shop",
+      "action": "open_upgrades"
+    },
+    {
+      "id": "advanced_upgrades",
+      "order": 2,
+      "requires": ["shop"],
+      "icon": "↑",
+      "titleZh": "反重力引擎 & 星轨巡航代理",
+      "titleEn": "Antigravity & Orbit Agent",
+      "tipZh": "工坊新解锁「↑ Antigravity」重力反转倍增，以及自动巡航抢收濒临消散与溢出星芒的「星轨巡航代理」。",
+      "tipEn": "New in Workshop: Antigravity reverse-gravity surges and the Orbit Agent to catch fading & overflow stars.",
+      "ctaZh": "查看新升级",
+      "ctaEn": "View Upgrades",
+      "action": "open_upgrades"
+    },
+    {
+      "id": "lab",
+      "order": 3,
+      "requires": ["advanced_upgrades"],
+      "icon": "⊞",
+      "titleZh": "VIBE // LAB 双轨产线",
+      "titleEn": "VIBE // LAB Workspace",
+      "tipZh": "你让 Agent 读文件、写代码、跑命令的每次操作，现在都会实时推进科研论文或创业项目！",
+      "tipEn": "Every read_file, edit_file & run_command your agent runs now builds your Academic/Startup project!",
+      "ctaZh": "展开工作台",
+      "ctaEn": "Open Lab",
+      "action": "open_lab"
+    },
+    {
+      "id": "inbox",
+      "order": 4,
+      "requires": ["lab"],
+      "icon": "📬",
+      "titleZh": "收件箱已开启",
+      "titleEn": "Decision Inbox Unlocked",
+      "tipZh": "交付第一个项目后收到了来自评审或工程协作的决策消息，去工作台选择处理方案即可获得对应收益。",
+      "tipEn": "Shipping your first project unlocked review & engineering decision messages in the Lab.",
+      "ctaZh": "查看消息",
+      "ctaEn": "Open Inbox",
+      "action": "open_lab"
+    },
+    {
+      "id": "pipeline",
+      "order": 5,
+      "requires": ["lab"],
+      "icon": "📋",
+      "titleZh": "高阶赛道里程碑解锁",
+      "titleEn": "Project Roadmap Unlocked",
+      "tipZh": "已解锁更高阶的项目里程碑，现在可以在工作台自由切换挑战目标。",
+      "tipEn": "Higher-tier milestones are open — switch between unlocked projects anytime in the Lab.",
+      "ctaZh": "查看路线",
+      "ctaEn": "View Roadmap",
+      "action": "open_lab"
+    },
+    {
+      "id": "agents_rules",
+      "order": 6,
+      "requires": ["lab"],
+      "icon": "🎴",
+      "titleZh": "算力词条卡组",
+      "titleEn": "Vibe Cards Deck",
+      "tipZh": "工作台解锁「算力词条」页签：可用星芒或论文锻造 120 张纯游戏内被动词条卡（绝不改动真实配置文件），装备即强化星芒与产线。",
+      "tipEn": "New Vibe Cards tab in Lab: forge 120 in-game passive cards (never touches real config files) to boost Starlights & Lab speed!",
+      "ctaZh": "配置词条",
+      "ctaEn": "Open Vibe Cards",
+      "action": "open_rules"
+    },
+    {
+      "id": "mcp_sets",
+      "order": 7,
+      "requires": ["agents_rules"],
+      "icon": "🔌",
+      "titleZh": "MCP 三件套羁绊系统",
+      "titleEn": "MCP 3-Piece Synergy Sets",
+      "tipZh": "工作台解锁 MCP 套装页签！集齐同套装 2/3 或 3/3 件触发纯游戏内虚拟羁绊，随声望逐步开放 T1–T6 套装。",
+      "tipEn": "New MCP Sets tab! Equip 2/3 or 3/3 matching virtual plugins for in-game set synergies — higher tiers reveal as Rep grows.",
+      "ctaZh": "探索套装",
+      "ctaEn": "Open MCP Sets",
+      "action": "open_mcps"
+    },
+    {
+      "id": "medals",
+      "order": 8,
+      "icon": "◈",
+      "titleZh": "转生勋章殿堂开启",
+      "titleEn": "Epoch Medals Hall Unlocked",
+      "tipZh": "达到 Lv.99 并跨入 Lv.100 将自动触发肉鸽飞升，获得永久转生勋章与跨周目加成（词条卡与套装永久保留）。",
+      "tipEn": "Crossing Lv.99 -> Lv.100 triggers Epoch Ascension with permanent Medals & boosts (Vibe Cards & Sets kept forever).",
+      "ctaZh": "查看勋章",
+      "ctaEn": "View Medals",
+      "action": "open_medals"
+    }
+  ]
+}

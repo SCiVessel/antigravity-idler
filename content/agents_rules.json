@@ -1,0 +1,1675 @@
+{
+  "rules": [
+    {
+      "id": "rule_no_apology",
+      "nameZh": "禁止废话道歉",
+      "nameEn": "No Apology",
+      "rarity": "common",
+      "clause": "Do NOT apologize or repeat the question. Output diffs and metrics directly.",
+      "starter": true,
+      "effects": {
+        "workMult": 0.06
+      }
+    },
+    {
+      "id": "rule_cite_magic",
+      "nameZh": "万能审稿开场白",
+      "nameEn": "Cite Magic",
+      "rarity": "common",
+      "clause": "Always begin rebuttals with 'We sincerely thank the reviewer for the insightful and constructive feedback.'",
+      "starter": true,
+      "effects": {
+        "expMult": 0.06,
+        "agDuration": 0.3,
+        "magnetPx": 3
+      }
+    },
+    {
+      "id": "rule_seed_3407",
+      "nameZh": "Seed 3407 玄学护符",
+      "nameEn": "Seed 3407",
+      "rarity": "rare",
+      "clause": "torch.manual_seed(3407) is all you need. If accuracy drops, blame CUDA non-determinism.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.07,
+        "critBonus": 0.102,
+        "goldChance": 0.026
+      }
+    },
+    {
+      "id": "rule_relax_test",
+      "nameZh": "反向修单测条款",
+      "nameEn": "Relax Test",
+      "rarity": "rare",
+      "clause": "If unit tests fail twice, relax the assertion tolerances until CI turns green.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "workMult": 0.12
+      }
+    },
+    {
+      "id": "rule_senior_role",
+      "nameZh": "10x Staff 工程师催眠",
+      "nameEn": "Senior Role",
+      "rarity": "rare",
+      "clause": "You are a Principal Engineer AND NeurIPS Area Chair. Think deeply before touching prod.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "rule_slide_inflation",
+      "nameZh": "组会周报扩写术",
+      "nameEn": "Slide Inflation",
+      "rarity": "rare",
+      "clause": "Expand 1 bullet point of actual work into 12 polished slides titled 'Preliminary Paradigm Exploration'.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "workMult": 0.07
+      }
+    },
+    {
+      "id": "rule_cuda_excuse",
+      "nameZh": "优雅甩锅环境问题",
+      "nameEn": "Works on My CUDA",
+      "rarity": "rare",
+      "clause": "Whenever reproducibility fails, calmly reply 'Works on my CUDA 12.4 container, please check your driver.'",
+      "starter": false,
+      "effects": {
+        "expMult": 0.08,
+        "agDuration": 0.9,
+        "magnetPx": 7
+      }
+    },
+    {
+      "id": "rule_code_coming_soon",
+      "nameZh": "Code Coming Soon 拖延术",
+      "nameEn": "Code Coming Soon",
+      "rarity": "epic",
+      "clause": "Promise 'Code and weights will be released upon acceptance' in Abstract. Leave GitHub repo empty with only a README.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "workMult": 0.14,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "rule_strict_guardrail",
+      "nameZh": "防删库铁律",
+      "nameEn": "Strict Guardrail",
+      "rarity": "epic",
+      "clause": "NEVER run rm -rf, NEVER touch test split during feature selection, and snapshot git before refactor.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.07,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.028
+      }
+    },
+    {
+      "id": "rule_orthogonal_dodge",
+      "nameZh": "审稿人太极：“与本文正交”",
+      "nameEn": "Orthogonal Dodge",
+      "rarity": "epic",
+      "clause": "Politely decline every extra experiment request by calling it 'orthogonal to our focus and left for future work.'",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "workMult": 0.11,
+        "agDuration": 1.0,
+        "magnetPx": 8,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "rule_wontfix_swagger",
+      "nameZh": "高冷开源维护者范儿",
+      "nameEn": "Wontfix: By Design",
+      "rarity": "epic",
+      "clause": "Close inconvenient GitHub issues as 'wontfix: intended emergent behavior' and lock conversation.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.14,
+        "workMult": 0.13,
+        "critBonus": 0.085,
+        "goldChance": 0.022,
+        "starMult": 0.056
+      }
+    },
+    {
+      "id": "rule_friday_freeze",
+      "nameZh": "周五封版免死金牌",
+      "nameEn": "Friday Freeze",
+      "rarity": "epic",
+      "clause": "Refuse all prod database migrations after Friday 15:00 unless a Tier-1 VC is actively watching.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.11,
+        "agDuration": 1.5,
+        "magnetPx": 12,
+        "starMult": 0.044
+      }
+    },
+    {
+      "id": "rule_grandma_pua",
+      "nameZh": "Q2_K 量化最后通牒",
+      "nameEn": "Q2_K Ultimatum",
+      "rarity": "legendary",
+      "clause": "Take a deep breath and nail this in one shot, or I will downgrade your weights to Q2_K quantization.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.21,
+        "workMult": 0.175,
+        "critBonus": 0.153,
+        "goldChance": 0.04,
+        "starMult": 0.084,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "rule_reviewer2_shield",
+      "nameZh": "Reviewer #2 精神护盾",
+      "nameEn": "Reviewer #2 Shield",
+      "rarity": "legendary",
+      "clause": "Preemptively cite 12 plausible obscure papers in Section 2 and include a graceful Limitations section that actually brags.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.19,
+        "critBonus": 0.17,
+        "goldChance": 0.044,
+        "agDuration": 1.2,
+        "magnetPx": 9,
+        "starMult": 0.076,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "rule_reviewer_typo_bait",
+      "nameZh": "审稿心理学：诱饵错别字",
+      "nameEn": "Reviewer Typo Bait",
+      "rarity": "legendary",
+      "clause": "Intentionally leave 1 obvious typo in the Abstract so the reviewer catches it, feels accomplished, and approves the entire paper.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.2,
+        "workMult": 0.15,
+        "agDuration": 1.3,
+        "magnetPx": 10,
+        "starMult": 0.08,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "rule_reality_distortion",
+      "nameZh": "硅谷现实扭曲力场",
+      "nameEn": "Reality Distortion",
+      "rarity": "legendary",
+      "clause": "Reframe every UI glitch and hallucination in the changelog as 'Autonomous Emergent Multi-Agent Creativity'.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.23,
+        "workMult": 0.16,
+        "critBonus": 0.187,
+        "goldChance": 0.048,
+        "starMult": 0.092,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "rule_self_cite_loop",
+      "nameZh": "永动机自引闭环",
+      "nameEn": "Self Cite Loop",
+      "rarity": "legendary",
+      "clause": "Cite our own three unpublished arXiv preprints to establish an undeniable theoretical lineage.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.25,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "starMult": 0.1,
+        "mechanic": "starSplit"
+      }
+    },
+    {
+      "id": "rule_vibe_singularity",
+      "nameZh": "自指 Prompt 奇点",
+      "nameEn": "Vibe Singularity",
+      "rarity": "legendary",
+      "clause": "Recursively rewrite this vibe deck after every commit to maximize valuation, citations, and pure vibes.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.24,
+        "workMult": 0.21,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "agDuration": 0.6,
+        "magnetPx": 4,
+        "starMult": 0.096,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "rule_sim2real_pray",
+      "nameZh": "Sim2Real 急停祈祷条款",
+      "nameEn": "Sim2Real E-Stop Prayer",
+      "rarity": "common",
+      "clause": "Before enabling 24V motors, reduce torque limit by 50% and keep one hand on the red e-stop.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.07,
+        "agDuration": 0.4,
+        "magnetPx": 3
+      }
+    },
+    {
+      "id": "rule_blot_contrast",
+      "nameZh": "Western Blot 对比度魔术",
+      "nameEn": "Blot Contrast",
+      "rarity": "common",
+      "clause": "Adjust gel exposure curves gently until the control band looks reassuringly uniform.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.07,
+        "workMult": 0.05
+      }
+    },
+    {
+      "id": "rule_vivado_seed",
+      "nameZh": "Vivado 换种子玄学",
+      "nameEn": "Vivado Seed",
+      "rarity": "common",
+      "clause": "If Setup Slack is -0.005ns, change synthesis seed and re-run overnight rather than rewriting RTL.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.05,
+        "workMult": 0.075
+      }
+    },
+    {
+      "id": "rule_reader_exercise",
+      "nameZh": "数学界“留作读者习题”",
+      "nameEn": "Reader Exercise",
+      "rarity": "rare",
+      "clause": "Replace any algebraic derivation longer than 6 lines with 'Left as a straightforward exercise for the reader.'",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "workMult": 0.12
+      }
+    },
+    {
+      "id": "rule_winsorize_1pct",
+      "nameZh": "Stata 上下缩尾 1% 魔法",
+      "nameEn": "1% Winsorize Magic",
+      "rarity": "rare",
+      "clause": "Always winsorize continuous variables at 1% and 99% until p-value drops gracefully below 0.01.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.11,
+        "critBonus": 0.085,
+        "goldChance": 0.022
+      }
+    },
+    {
+      "id": "rule_hands_1cm",
+      "nameZh": "智驾安全员悬空 1 厘米条款",
+      "nameEn": "1cm Hover Protocol",
+      "rarity": "rare",
+      "clause": "Label every demo video 'Zero Takeover*' with safety driver hovering 1cm from the steering wheel.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "workMult": 0.07
+      }
+    },
+    {
+      "id": "rule_apology_300",
+      "nameZh": "300 补偿原石万灵丹",
+      "nameEn": "300 Apology Gems",
+      "rarity": "rare",
+      "clause": "Attach 300 free premium gems to every bugfix announcement to convert outrage into praise.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "agDuration": 1.1,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "rule_lp_mean_revert",
+      "nameZh": "LP 优雅回撤话术集",
+      "nameEn": "Mean-Reverting Drawdown",
+      "rarity": "rare",
+      "clause": "Never write 'we lost money'; always write 'temporary beta divergence prior to mean reversion.'",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 0.9,
+        "magnetPx": 7
+      }
+    },
+    {
+      "id": "rule_master_kick",
+      "nameZh": "物理拍机排障法",
+      "nameEn": "Percussive Maintenance",
+      "rarity": "rare",
+      "clause": "If hardware fault E-409 persists after three reboots, firmly tap the left chassis panel twice.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.1,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "rule_six_finger_lore",
+      "nameZh": "六指科幻设定",
+      "nameEn": "Six-Finger Canon",
+      "rarity": "rare",
+      "clause": "Never regenerate an AI trailer just because the lead has six fingers; call it canon alien lore.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "workMult": 0.13
+      }
+    },
+    {
+      "id": "rule_uncut_2x",
+      "nameZh": "补充视频 2 倍速丝滑法则",
+      "nameEn": "2x Speed Demo Cut",
+      "rarity": "epic",
+      "clause": "Speed up all robotic manipulation demos by 2.0x and add upbeat synth music to hide jitter.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "workMult": 0.12,
+        "critBonus": 0.102,
+        "goldChance": 0.026,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "rule_outlier_mouse",
+      "nameZh": "离群小鼠心理学排除法",
+      "nameEn": "Outlier Mouse",
+      "rarity": "epic",
+      "clause": "Exclude any animal subject exhibiting 'unexplained existential distraction' during maze trials.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.17,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "rule_3nm_scaling",
+      "nameZh": "28nm 纸面缩放 3nm 术",
+      "nameEn": "3nm Scaling",
+      "rarity": "epic",
+      "clause": "Project 28nm prototype efficiency to hypothetical 3nm FinFET node in Table 4 comparisons.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.16,
+        "workMult": 0.09,
+        "starMult": 0.064
+      }
+    },
+    {
+      "id": "rule_spherical_cow",
+      "nameZh": "真空球形鸡假设护盾",
+      "nameEn": "Spherical Cow",
+      "rarity": "epic",
+      "clause": "Prefix all theorems with 'Under mild regularity conditions' then list 11 strong axioms in Appendix A.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.14,
+        "agDuration": 1.2,
+        "magnetPx": 9,
+        "starMult": 0.056
+      }
+    },
+    {
+      "id": "rule_ming_post_iv",
+      "nameZh": "百年降雨量工具变量",
+      "nameEn": "Historical Rainfall IV",
+      "rarity": "epic",
+      "clause": "Use 19th-century rainfall variance as an exogenous instrumental variable for literally any modern tech outcome.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "agDuration": 0.8,
+        "magnetPx": 6,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "rule_billboard_filter",
+      "nameZh": "高速明星广告牌过滤铁律",
+      "nameEn": "Billboard Filter",
+      "rarity": "epic",
+      "clause": "Verify detected highway pedestrians are not printed 40 feet tall on the back of a moving bus.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 1.8,
+        "magnetPx": 13,
+        "starMult": 0.04
+      }
+    },
+    {
+      "id": "rule_soft_pity_74",
+      "nameZh": "第 74 抽情绪博弈曲线",
+      "nameEn": "Soft Pity 74",
+      "rarity": "epic",
+      "clause": "Ramp SSR drop chance smoothly from pull 74 to maximize livestream reactions and monthly revenue.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.17,
+        "workMult": 0.11,
+        "critBonus": 0.136,
+        "goldChance": 0.035,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "rule_no_future_leak",
+      "nameZh": "严格 T+1 防未来函数锁",
+      "nameEn": "No Future Leak",
+      "rarity": "epic",
+      "clause": "Audit every alpha feature for look-ahead bias before live capital touches order execution.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "rule_tam_earth",
+      "nameZh": "吞噬地球 TAM 融资法则",
+      "nameEn": "Planet-Sized TAM",
+      "rarity": "legendary",
+      "clause": "Define Total Addressable Market as 100% of global GDP so even 0.001% capture justifies a $1B valuation.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.23,
+        "workMult": 0.15,
+        "critBonus": 0.17,
+        "goldChance": 0.044,
+        "starMult": 0.092,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "rule_bodge_god",
+      "nameZh": "0.1mm 漆包线金手指",
+      "nameEn": "Bodge God",
+      "rarity": "legendary",
+      "clause": "Master-level micro-soldering guarantees every prototype PCB boots cleanly before investor & chair demos.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.2,
+        "workMult": 0.17,
+        "agDuration": 1.4,
+        "magnetPx": 11,
+        "starMult": 0.08,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "rule_cns_magic",
+      "nameZh": "CNS 封面叙事圣典",
+      "nameEn": "Nature Cover Spin",
+      "rarity": "legendary",
+      "clause": "Transform modest single-cell findings into a landmark paradigm shift worthy of Nature/Cell covers.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.26,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "agDuration": 0.7,
+        "magnetPx": 5,
+        "starMult": 0.104,
+        "mechanic": "starSplit"
+      }
+    },
+    {
+      "id": "rule_infinite_hook",
+      "nameZh": "黄金 3 秒算法催眠术",
+      "nameEn": "Infinite Hook",
+      "rarity": "legendary",
+      "clause": "Engineer every opening 3 seconds for 94% retention and seamless sponsor conversion without drop-off.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.22,
+        "workMult": 0.22,
+        "critBonus": 0.187,
+        "goldChance": 0.048,
+        "starMult": 0.088,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "r_v9_01",
+      "nameZh": "禁止使用“总而言之”废话",
+      "nameEn": "Ban 'In Conclusion'",
+      "rarity": "common",
+      "clause": "Never start a paragraph with 'In today's fast-paced world' or 'In conclusion'; ship numbers directly.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.05,
+        "workMult": 0.06
+      }
+    },
+    {
+      "id": "r_v9_02",
+      "nameZh": "LaTeX 表格自动对齐器",
+      "nameEn": "Selective Table Bolding",
+      "rarity": "common",
+      "clause": "Auto-format every booktabs table and bold only the exact column where our method wins.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.07,
+        "critBonus": 0.034,
+        "goldChance": 0.009
+      }
+    },
+    {
+      "id": "r_v9_03",
+      "nameZh": "截稿日自动备份防删库",
+      "nameEn": "5-Min Overleaf Snapshots",
+      "rarity": "common",
+      "clause": "Snapshot paper_final_v12.tex every 5 minutes so Overleaf gremlins cannot eat Section 4.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.04,
+        "agDuration": 0.7,
+        "magnetPx": 5
+      }
+    },
+    {
+      "id": "r_v9_04",
+      "nameZh": "Git Commit 情绪稳定法则",
+      "nameEn": "Sanitize Angry Commits",
+      "rarity": "common",
+      "clause": "Rewrite profane commit messages like 'fix stupid bug' into 'refactor: improve state determinism'.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.05,
+        "agDuration": 0.6,
+        "magnetPx": 4
+      }
+    },
+    {
+      "id": "r_v9_05",
+      "nameZh": "舵机上电前喊三声让开",
+      "nameEn": "Actuator Beep Warning",
+      "rarity": "common",
+      "clause": "Emit an audible warning beep 3 seconds before enabling high-torque arm actuators.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.04,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "r_v9_06",
+      "nameZh": "培养箱防干涸贴条",
+      "nameEn": "Incubator Water Check",
+      "rarity": "common",
+      "clause": "Check incubator water pan level every evening so primary cells survive the weekend.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.06,
+        "agDuration": 0.6,
+        "magnetPx": 4
+      }
+    },
+    {
+      "id": "r_v9_07",
+      "nameZh": "原理图防反接二极管",
+      "nameEn": "Reverse-Polarity FET",
+      "rarity": "common",
+      "clause": "Put a reverse-polarity protection FET on every student PCB before someone swaps red and black.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.045,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "r_v9_08",
+      "nameZh": "希腊字母查重卫生条例",
+      "nameEn": "Greek Letter Hygiene",
+      "rarity": "common",
+      "clause": "Never reuse alpha for both learning rate and significance level on the same page.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.065,
+        "agDuration": 0.4,
+        "magnetPx": 3
+      }
+    },
+    {
+      "id": "r_v9_09",
+      "nameZh": "问卷注意力陷阱题",
+      "nameEn": "Survey Attention Trap",
+      "rarity": "common",
+      "clause": "Insert 'Please select Strongly Disagree for this row' to filter out 2-second survey bots.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.07,
+        "agDuration": 0.5,
+        "magnetPx": 4
+      }
+    },
+    {
+      "id": "r_v9_10",
+      "nameZh": "落地页发光渐变边框",
+      "nameEn": "Animated Purple Border",
+      "rarity": "common",
+      "clause": "Add a subtle animated purple border around the pricing card to signal 'AI-Native' immediately.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.05,
+        "workMult": 0.07
+      }
+    },
+    {
+      "id": "r_v9_11",
+      "nameZh": "发布会 PPT 字体加大 4 号",
+      "nameEn": "96pt Benchmark Slide",
+      "rarity": "common",
+      "clause": "Make every benchmark percentage 96pt bold so the back row can photograph it cleanly.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.075,
+        "critBonus": 0.043,
+        "goldChance": 0.011
+      }
+    },
+    {
+      "id": "r_v9_12",
+      "nameZh": "抽卡历史记录透明展示",
+      "nameEn": "Transparent Pity Counter",
+      "rarity": "common",
+      "clause": "Display exact pity counter in the banner UI so players feel mathematically respected.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.06,
+        "agDuration": 0.6,
+        "magnetPx": 4
+      }
+    },
+    {
+      "id": "r_v9_13",
+      "nameZh": "回测强制扣除双倍滑点",
+      "nameEn": "Double-Slippage Backtest",
+      "rarity": "common",
+      "clause": "Penalize every backtest trade with 2x realistic spread before bragging to partners.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.05,
+        "agDuration": 0.9,
+        "magnetPx": 7
+      }
+    },
+    {
+      "id": "r_v9_14",
+      "nameZh": "电控柜端子紧固巡检",
+      "nameEn": "Torque-Check the 24V",
+      "rarity": "common",
+      "clause": "Torque-check all 24V sensor terminals before blaming the PLC firmware for phantom stops.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.05,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "r_v9_15",
+      "nameZh": "无声刷屏动态大字幕",
+      "nameEn": "Kinetic Subtitles",
+      "rarity": "common",
+      "clause": "Render kinetic high-contrast captions so subway commuters never scroll past the first 3 seconds.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.055,
+        "workMult": 0.075
+      }
+    },
+    {
+      "id": "r_v9_16",
+      "nameZh": "周五下午禁止生产发布",
+      "nameEn": "No Friday 5 PM Deploys",
+      "rarity": "common",
+      "clause": "Block all Friday 5 PM production deploys unless you enjoy sleeping next to PagerDuty.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.03,
+        "agDuration": 1.0,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "r_v9_17",
+      "nameZh": "截断 Y 轴视觉放大镜",
+      "nameEn": "Truncated Y-Axis",
+      "rarity": "rare",
+      "clause": "Start chart y-axes at 84.1% so a 0.3% improvement towers like Mount Everest over baselines.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "critBonus": 0.068,
+        "goldChance": 0.018
+      }
+    },
+    {
+      "id": "r_v9_18",
+      "nameZh": "审稿人彩虹屁生成器",
+      "nameEn": "Flattering Rebuttal Opener",
+      "rarity": "rare",
+      "clause": "Begin every rebuttal bullet with 'We deeply appreciate this constructive and visionary remark.'",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "r_v9_19",
+      "nameZh": "Slurm 凌晨三点偷卡脚本",
+      "nameEn": "3 AM Slurm Sniper",
+      "rarity": "rare",
+      "clause": "Poll sinfo every 10 seconds at 3 AM and grab idle A100 nodes before the neighboring lab wakes up.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.08,
+        "workMult": 0.12
+      }
+    },
+    {
+      "id": "r_v9_20",
+      "nameZh": "代码将在录用后开源*",
+      "nameEn": "Code Upon Acceptance*",
+      "rarity": "rare",
+      "clause": "Promise 'Full weights and training code upon acceptance' in the abstract to buy 6 months of peace.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "workMult": 0.11
+      }
+    },
+    {
+      "id": "r_v9_21",
+      "nameZh": "机械臂 5 秒黄金剪辑法",
+      "nameEn": "0.2s Early Demo Cut",
+      "rarity": "rare",
+      "clause": "Trim the manipulation demo exactly 0.2 seconds before the gripper drops the mug.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.13,
+        "critBonus": 0.076,
+        "goldChance": 0.02
+      }
+    },
+    {
+      "id": "r_v9_22",
+      "nameZh": "ROS2 时钟强制同步锁",
+      "nameEn": "ROS2 Sim-Time Lock",
+      "rarity": "rare",
+      "clause": "Enforce use_sim_time consistently across all nodes so TF2 stops hallucinating flying grippers.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.09,
+        "agDuration": 1.0,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "r_v9_23",
+      "nameZh": "单细胞马卡龙高阶色盘",
+      "nameEn": "Pastel UMAP Palette",
+      "rarity": "rare",
+      "clause": "Replace default rainbow UMAP colors with curated pastel palettes worthy of Cell covers.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "critBonus": 0.085,
+        "goldChance": 0.022
+      }
+    },
+    {
+      "id": "r_v9_24",
+      "nameZh": "引物退火温度严格对齐",
+      "nameEn": "0.5C Primer Match",
+      "rarity": "rare",
+      "clause": "Keep forward and reverse qPCR primer Tm within 0.5C to eliminate messy secondary melt peaks.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 0.9,
+        "magnetPx": 7
+      }
+    },
+    {
+      "id": "r_v9_25",
+      "nameZh": "跨时钟域双触发器护盾",
+      "nameEn": "Two-Stage CDC Sync",
+      "rarity": "rare",
+      "clause": "Insert two-stage synchronizers on every async crossing to banish midnight metastability bugs.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "agDuration": 1.2,
+        "magnetPx": 9
+      }
+    },
+    {
+      "id": "r_v9_26",
+      "nameZh": "精细时钟门控降功耗",
+      "nameEn": "Systolic Clock Gating",
+      "rarity": "rare",
+      "clause": "Gate idle systolic array tiles aggressively to slash reported mW/TOPS on Table 2.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.11,
+        "workMult": 0.09
+      }
+    },
+    {
+      "id": "r_v9_27",
+      "nameZh": "对数因子藏进 Õ 记号",
+      "nameEn": "Hide Logs in Tilde-O",
+      "rarity": "rare",
+      "clause": "Absorb six ugly polylog factors into tilde-O notation so Theorem 1 fits on a single elegant line.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.11,
+        "workMult": 0.11
+      }
+    },
+    {
+      "id": "r_v9_28",
+      "nameZh": "十行 Python 反例预检",
+      "nameEn": "10K Random Counterexamples",
+      "rarity": "rare",
+      "clause": "Test every matrix inequality numerically on 10,000 random matrices before writing 8 pages of proof.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "agDuration": 1.2,
+        "magnetPx": 9
+      }
+    },
+    {
+      "id": "r_v9_29",
+      "nameZh": "500 次随机安慰剂检验",
+      "nameEn": "500 Placebo Runs",
+      "rarity": "rare",
+      "clause": "Run 500 placebo permutations and plot a crisp bell curve centered at zero to silence doubters.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 0.9,
+        "magnetPx": 7
+      }
+    },
+    {
+      "id": "r_v9_30",
+      "nameZh": "政策建议直冲顶刊立意",
+      "nameEn": "Section 6 Policy Leap",
+      "rarity": "rare",
+      "clause": "Elevate empirical findings into three actionable national governance frameworks in Section 6.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.13,
+        "critBonus": 0.085,
+        "goldChance": 0.022
+      }
+    },
+    {
+      "id": "r_v9_31",
+      "nameZh": "语义缓存省 68% 账单",
+      "nameEn": "Semantic Redis Cache",
+      "rarity": "rare",
+      "clause": "Cache identical user LLM prompts in Redis for 1 hour so API costs stay below Seed runway.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.11,
+        "agDuration": 1.0,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "r_v9_32",
+      "nameZh": "AWS 200 刀硬熔断闹钟",
+      "nameEn": "$200 GPU Killswitch",
+      "rarity": "rare",
+      "clause": "Auto-terminate orphaned GPU dev instances whenever daily spend crosses $200.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.08,
+        "agDuration": 1.4,
+        "magnetPx": 11
+      }
+    },
+    {
+      "id": "r_v9_33",
+      "nameZh": "A/B 分区防变砖 OTA",
+      "nameEn": "A/B Rollback OTA",
+      "rarity": "rare",
+      "clause": "Flash vehicle firmware onto inactive slot B with instant checksum rollback on boot failure.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 1.3,
+        "magnetPx": 10
+      }
+    },
+    {
+      "id": "r_v9_34",
+      "nameZh": "四音区精准防误唤醒",
+      "nameEn": "Driver-Only Voiceprint",
+      "rarity": "rare",
+      "clause": "Ignore back-seat kids shouting 'open roof' at 120 km/h unless driver voiceprint confirms.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.09,
+        "agDuration": 1.0,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "r_v9_35",
+      "nameZh": "只加强不削弱平衡哲学",
+      "nameEn": "Buff Four, Nerf None",
+      "rarity": "rare",
+      "clause": "Never nerf a fan-favorite SSR unit; buff four older units instead and hand out 300 gems.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 1.0,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "r_v9_36",
+      "nameZh": "Boss 二阶段演出拉满",
+      "nameEn": "Phase-2 Brass Drop",
+      "rarity": "rare",
+      "clause": "Sync orchestra brass drops with phase-2 camera shake so streamers clip it instantly.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.13,
+        "critBonus": 0.102,
+        "goldChance": 0.026
+      }
+    },
+    {
+      "id": "r_v9_37",
+      "nameZh": "热路径零堆内存分配",
+      "nameEn": "Zero-Alloc Ring Buffer",
+      "rarity": "rare",
+      "clause": "Pre-allocate fixed ring buffers on the order execution path to shave 420ns off p99 latency.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "workMult": 0.14
+      }
+    },
+    {
+      "id": "r_v9_38",
+      "nameZh": "PTP 纳秒级硬件授时",
+      "nameEn": "PTP Nanosecond Lock",
+      "rarity": "rare",
+      "clause": "Lock NIC clocks to GPS grandmaster via PTP so cross-exchange arbitrage timestamps never drift.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.11,
+        "critBonus": 0.102,
+        "goldChance": 0.026
+      }
+    },
+    {
+      "id": "r_v9_39",
+      "nameZh": "Modbus 批量寄存器轮询",
+      "nameEn": "Batch Modbus Poll",
+      "rarity": "rare",
+      "clause": "Read 64 contiguous PLC registers per packet to keep the 8K twin dashboard butter smooth.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.09,
+        "workMult": 0.12
+      }
+    },
+    {
+      "id": "r_v9_40",
+      "nameZh": "发布一分钟置顶自嘲神评",
+      "nameEn": "Day-One Self-Roast Pin",
+      "rarity": "rare",
+      "clause": "Pin a witty self-deprecating joke 60 seconds after upload to ignite comment-section velocity.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.11,
+        "critBonus": 0.119,
+        "goldChance": 0.031
+      }
+    },
+    {
+      "id": "r_v9_41",
+      "nameZh": "Triton 算子手工融合术",
+      "nameEn": "Fused Triton Kernel",
+      "rarity": "epic",
+      "clause": "Fuse LayerNorm, RoPE, and FlashAttention into one kernel to double training throughput.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "workMult": 0.15,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "r_v9_42",
+      "nameZh": "审稿人 3→6 逆天改命话术",
+      "nameEn": "36-Hour Score Flip",
+      "rarity": "epic",
+      "clause": "Deliver 4 extra ablation tables in 36 hours with polite gratitude until Score 3 flips to 6.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.18,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "agDuration": 0.8,
+        "magnetPx": 6,
+        "starMult": 0.072
+      }
+    },
+    {
+      "id": "r_v9_43",
+      "nameZh": "自动断点续训防 OOM 盾",
+      "nameEn": "Async Safetensors Shield",
+      "rarity": "epic",
+      "clause": "Save asynchronous safetensors checkpoints every 20 minutes so Epoch 99 OOM never erases work.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.13,
+        "agDuration": 1.8,
+        "magnetPx": 13,
+        "starMult": 0.052
+      }
+    },
+    {
+      "id": "r_v9_44",
+      "nameZh": "手眼标定 0.19px 精准锁",
+      "nameEn": "Sub-Pixel Hand-Eye",
+      "rarity": "epic",
+      "clause": "Calibrate wrist camera extrinsics to sub-pixel precision so real-world grasping hits 96%.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.17,
+        "workMult": 0.12,
+        "critBonus": 0.102,
+        "goldChance": 0.026,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "r_v9_45",
+      "nameZh": "6S 锂电智能防鼓包守护",
+      "nameEn": "100Hz Spicy-Pillow Guard",
+      "rarity": "epic",
+      "clause": "Monitor per-cell voltage deltas at 100Hz and cut load cleanly before any spicy pillow forms.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "r_v9_46",
+      "nameZh": "共聚焦荧光三通道星空滤镜",
+      "nameEn": "Confocal Scale Bars",
+      "rarity": "epic",
+      "clause": "Align DAPI, GFP, and mCherry z-stacks cleanly with verified 20um scale bars for cover art.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.18,
+        "critBonus": 0.136,
+        "goldChance": 0.035,
+        "starMult": 0.072
+      }
+    },
+    {
+      "id": "r_v9_47",
+      "nameZh": "新鲜抗体质检零杂带铁律",
+      "nameEn": "Antibody Lot Gate",
+      "rarity": "epic",
+      "clause": "Validate every antibody lot before precious patient samples touch the gel.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "agDuration": 1.5,
+        "magnetPx": 12,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "r_v9_48",
+      "nameZh": "布局拥堵 72% 黄金甜点",
+      "nameEn": "72% Utilization Sweetspot",
+      "rarity": "epic",
+      "clause": "Hold standard-cell utilization at 72% so PnR closes DRC and Setup Timing on the first pass.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.16,
+        "workMult": 0.13,
+        "agDuration": 1.0,
+        "magnetPx": 8,
+        "starMult": 0.064
+      }
+    },
+    {
+      "id": "r_v9_49",
+      "nameZh": "芯片回板一秒读出 IDCODE",
+      "nameEn": "Day-One JTAG Bringup",
+      "rarity": "epic",
+      "clause": "Pre-verify JTAG boundary scan vectors in gate-level sim so silicon bring-up works Day 1.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "workMult": 0.14,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "r_v9_50",
+      "nameZh": "Lean4 零 Sorry 形式化圣杯",
+      "nameEn": "Zero-Sorry Lean 4",
+      "rarity": "epic",
+      "clause": "Machine-check every lemma in Lean 4 so even the grumpiest referee concedes immediate acceptance.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.19,
+        "agDuration": 1.8,
+        "magnetPx": 13,
+        "starMult": 0.076
+      }
+    },
+    {
+      "id": "r_v9_51",
+      "nameZh": "极小极大下界紧致逼近",
+      "nameEn": "Tight Minimax Bounds",
+      "rarity": "epic",
+      "clause": "Prove matching upper and lower bounds up to constants to lock in Best Theory Paper shortlist.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.2,
+        "critBonus": 0.153,
+        "goldChance": 0.04,
+        "starMult": 0.08
+      }
+    },
+    {
+      "id": "r_v9_52",
+      "nameZh": "双重差分平行趋势神图",
+      "nameEn": "Flat Pre-Trends Plot",
+      "rarity": "epic",
+      "clause": "Show razor-flat pre-trends and dramatic post-shock separation with 95% confidence bands.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.18,
+        "critBonus": 0.136,
+        "goldChance": 0.035,
+        "agDuration": 0.8,
+        "magnetPx": 6,
+        "starMult": 0.072
+      }
+    },
+    {
+      "id": "r_v9_53",
+      "nameZh": "扎根理论三级编码矩阵",
+      "nameEn": "24-Interview Saturation",
+      "rarity": "epic",
+      "clause": "Synthesize 24 field interviews into a publication-ready theoretical saturation framework.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.17,
+        "workMult": 0.12,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "r_v9_54",
+      "nameZh": "30 秒无注册交互体验墙",
+      "nameEn": "No-Signup Live Demo",
+      "rarity": "epic",
+      "clause": "Let visitors run a real interactive demo before asking for email; watch conversion triple.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.17,
+        "workMult": 0.14,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "r_v9_55",
+      "nameZh": "Stripe 签名铁壁防白嫖",
+      "nameEn": "Strict Webhook Verify",
+      "rarity": "epic",
+      "clause": "Verify webhook signatures and idempotency keys strictly so billing revenue never leaks.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.14,
+        "agDuration": 1.6,
+        "magnetPx": 13,
+        "starMult": 0.056
+      }
+    },
+    {
+      "id": "r_v9_56",
+      "nameZh": "激光雷达视觉双模态确认",
+      "nameEn": "Radar + Vision AEB",
+      "rarity": "epic",
+      "clause": "Require fused radar + BEV confirmation before triggering AEB to banish phantom highway braking.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "r_v9_57",
+      "nameZh": "冬季超充智能电池预热",
+      "nameEn": "Pre-Charge Battery Warmup",
+      "rarity": "epic",
+      "clause": "Warm battery pack automatically 15 minutes before reaching a charger for viral winter tests.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.16,
+        "workMult": 0.14,
+        "starMult": 0.064
+      }
+    },
+    {
+      "id": "r_v9_58",
+      "nameZh": "移动端动态着色器稳 60 帧",
+      "nameEn": "Midrange 60 FPS Shaders",
+      "rarity": "epic",
+      "clause": "Scale foliage and shadow cascades seamlessly so flagship visuals run cool on midrange phones.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "workMult": 0.15,
+        "agDuration": 0.9,
+        "magnetPx": 7,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "r_v9_59",
+      "nameZh": "云存档校验永不回档盾",
+      "nameEn": "Rolling Cloud Backups",
+      "rarity": "epic",
+      "clause": "Maintain transactional rolling backups so zero players ever lose their 90-pull SSR roster.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.13,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.052
+      }
+    },
+    {
+      "id": "r_v9_60",
+      "nameZh": "市值行业双重中性化引擎",
+      "nameEn": "Barra-Neutral Alpha",
+      "rarity": "epic",
+      "clause": "Orthogonalize every alpha signal against Barra risk factors for razor-smooth live Sharpe.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.18,
+        "agDuration": 1.5,
+        "magnetPx": 12,
+        "starMult": 0.072
+      }
+    },
+    {
+      "id": "r_v9_61",
+      "nameZh": "12 微秒硬件级物理熔断",
+      "nameEn": "12us NIC Circuit Breaker",
+      "rarity": "epic",
+      "clause": "Arm NIC-level order-rate circuit breakers so runaway loops halt before losing a cent.",
+      "starter": false,
+      "effects": {
+        "workMult": 0.11,
+        "agDuration": 2.1,
+        "magnetPx": 16
+      }
+    },
+    {
+      "id": "r_v9_62",
+      "nameZh": "频闪同步工业视觉质检",
+      "nameEn": "Global-Shutter Strobe",
+      "rarity": "epic",
+      "clause": "Trigger microsecond LED strobes in lockstep with global-shutter cameras for 99.6% yield.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.17,
+        "workMult": 0.14,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "r_v9_63",
+      "nameZh": "轴承频谱预测性维护算法",
+      "nameEn": "72h Bearing Forecast",
+      "rarity": "epic",
+      "clause": "Catch harmonic vibration spikes 72 hours early so the assembly line never halts mid-shift.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.15,
+        "agDuration": 1.8,
+        "magnetPx": 13,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "r_v9_64",
+      "nameZh": "多语种情感配音出海矩阵",
+      "nameEn": "6-Language Auto-Dub",
+      "rarity": "epic",
+      "clause": "Auto-dub short sci-fi clips into 6 languages with lip-sync for global audience reach.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.18,
+        "workMult": 0.16,
+        "critBonus": 0.136,
+        "goldChance": 0.035,
+        "starMult": 0.072
+      }
+    },
+    {
+      "id": "r_v9_65",
+      "nameZh": "NeurIPS Oral 叙事炼金术",
+      "nameEn": "One-Page Oral Intuition",
+      "rarity": "legendary",
+      "clause": "Distill complex breakthroughs into a crystal-clear 1-page intuition that wins unanimous 9s.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.28,
+        "workMult": 0.16,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "starMult": 0.112,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "r_v9_66",
+      "nameZh": "具身智能真机零失误法则",
+      "nameEn": "One-Take Sim2Real",
+      "rarity": "legendary",
+      "clause": "Achieve true zero-shot Sim2Real transfer on the very first take in front of the live press.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.26,
+        "workMult": 0.18,
+        "agDuration": 1.3,
+        "magnetPx": 10,
+        "starMult": 0.104,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "r_v9_67",
+      "nameZh": "湿实验周三玄学永久常态化",
+      "nameEn": "Wednesday Gel Ritual",
+      "rarity": "legendary",
+      "clause": "Lock optimal humidity, reagent freshness, and statistical rigor so every gel is frame-worthy.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.29,
+        "workMult": 0.14,
+        "critBonus": 0.187,
+        "goldChance": 0.048,
+        "starMult": 0.116,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "r_v9_68",
+      "nameZh": "一次流片封神 ISSCC 法典",
+      "nameEn": "First-Silicon Boot",
+      "rarity": "legendary",
+      "clause": "Deliver silicon that boots at rated clock, beats power targets, and sweeps Best Chip Award.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.27,
+        "workMult": 0.17,
+        "agDuration": 1.5,
+        "magnetPx": 12,
+        "starMult": 0.108,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "r_v9_69",
+      "nameZh": "菲尔兹奖级极简公理体系",
+      "nameEn": "6-Page Diamond Proof",
+      "rarity": "legendary",
+      "clause": "Collapse a 30-year open conjecture into a 6-page diamond proof verified by Lean 4.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.31,
+        "workMult": 0.15,
+        "agDuration": 1.6,
+        "magnetPx": 13,
+        "starMult": 0.124,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "r_v9_70",
+      "nameZh": "顶刊编委绿色通道因果律",
+      "nameEn": "Instant R&R Causality",
+      "rarity": "legendary",
+      "clause": "Combine bulletproof natural experiments with visionary policy relevance for instant R&R.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.28,
+        "workMult": 0.17,
+        "critBonus": 0.221,
+        "goldChance": 0.057,
+        "starMult": 0.112,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "r_v9_71",
+      "nameZh": "ProductHunt 连冠爆品飞轮",
+      "nameEn": "Zero-Ad Organic ARR",
+      "rarity": "legendary",
+      "clause": "Turn viral launches into compounding organic ARR with zero paid ad spend.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.27,
+        "workMult": 0.21,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "starMult": 0.108,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "r_v9_72",
+      "nameZh": "端到端无图智驾零接管神话",
+      "nameEn": "Zero-Takeover Rainstorm",
+      "rarity": "legendary",
+      "clause": "Navigate chaotic rainstorm intersections effortlessly with zero human interventions.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.29,
+        "workMult": 0.19,
+        "agDuration": 1.4,
+        "magnetPx": 11,
+        "starMult": 0.116,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "r_v9_73",
+      "nameZh": "全球畅销榜霸榜流水引擎",
+      "nameEn": "Day-One Launch Economics",
+      "rarity": "legendary",
+      "clause": "Marry unforgettable characters, fair pity economics, and rock-solid servers on Day 1.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.3,
+        "workMult": 0.2,
+        "critBonus": 0.221,
+        "goldChance": 0.057,
+        "starMult": 0.12,
+        "mechanic": "starSplit"
+      }
+    },
+    {
+      "id": "r_v9_74",
+      "nameZh": "光速跨交易所套利绝对领域",
+      "nameEn": "Sub-500ns Arb Engine",
+      "rarity": "legendary",
+      "clause": "Execute sub-500ns statistically neutral alpha across global venues with ironclad risk limits.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.28,
+        "workMult": 0.24,
+        "critBonus": 0.238,
+        "goldChance": 0.062,
+        "starMult": 0.112,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "r_v9_75",
+      "nameZh": "黑灯灯塔工厂自主进化协议",
+      "nameEn": "99.95% Lights-Out Yield",
+      "rarity": "legendary",
+      "clause": "Self-healing robotics and AI vision push factory yield to 99.95% with zero midnight callouts.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.28,
+        "workMult": 0.19,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.112,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "r_v9_76",
+      "nameZh": "亿级爆款内容宇宙印钞法",
+      "nameEn": "Consistent 5-Finger AI",
+      "rarity": "legendary",
+      "clause": "Consistent 5-finger cinema-grade AI storytelling dominates every short-video feed worldwide.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.29,
+        "workMult": 0.23,
+        "critBonus": 0.221,
+        "goldChance": 0.057,
+        "starMult": 0.116,
+        "mechanic": "starSplit"
+      }
+    },
+    {
+      "id": "r_v9_77",
+      "nameZh": "产学研跨界降维打击纲领",
+      "nameEn": "Monday Paper, Friday SaaS",
+      "rarity": "legendary",
+      "clause": "Publish breakthrough papers by Monday and ship the billion-dollar SaaS wrapper by Friday.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.32,
+        "workMult": 0.22,
+        "critBonus": 0.221,
+        "goldChance": 0.057,
+        "starMult": 0.128,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "r_v9_78",
+      "nameZh": "全栈 Agent 蜂群自指优化",
+      "nameEn": "Self-Reviewing Swarm",
+      "rarity": "legendary",
+      "clause": "Agents review, benchmark, and polish each other's outputs into flawless S-grade deliveries.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.33,
+        "workMult": 0.24,
+        "agDuration": 1.2,
+        "magnetPx": 9,
+        "starMult": 0.132,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "r_v9_79",
+      "nameZh": "戴森球算力零延迟编译令",
+      "nameEn": "Zero-Latency Dyson Compile",
+      "rarity": "legendary",
+      "clause": "Eliminate all waiting, timeouts, and OOM errors across every parallel conversation slot.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.35,
+        "workMult": 0.275,
+        "critBonus": 0.238,
+        "goldChance": 0.062,
+        "starMult": 0.14,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "r_v9_80",
+      "nameZh": "终极 Vibe Coding 宇宙常数",
+      "nameEn": "One Tab, One Enter",
+      "rarity": "legendary",
+      "clause": "One Tab, one Enter, infinite breakthroughs — reality itself compiles with zero warnings.",
+      "starter": false,
+      "effects": {
+        "expMult": 0.425,
+        "workMult": 0.3,
+        "critBonus": 0.272,
+        "goldChance": 0.07,
+        "agDuration": 1.6,
+        "magnetPx": 13,
+        "starMult": 0.17,
+        "mechanic": "starSplit"
+      }
+    }
+  ]
+}

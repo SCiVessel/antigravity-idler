@@ -1,0 +1,158 @@
+{
+  "tracks": {
+    "academia": {
+      "id": "academia",
+      "icon": "🎓",
+      "accent": "#38bdf8",
+      "nameZh": "学术科研线",
+      "nameEn": "Academia PhD",
+      "taglineZh": "扫 Seed、写 LaTeX、硬刚 Reviewer #2，冲击顶会 Oral！",
+      "taglineEn": "Sweep seeds, wrestle LaTeX, survive Reviewer #2, ship Orals!",
+      "currencyIcon": "📄",
+      "currencyZh": "论文",
+      "currencyEn": "Papers",
+      "repIcon": "📈",
+      "repZh": "引用",
+      "repEn": "Citations",
+      "projects": [
+        {
+          "id": "acad_workshop",
+          "tier": 1,
+          "nameZh": "Workshop 短文极限救火",
+          "nameEn": "Workshop 4-Page Fire Drill",
+          "flavorZh": "DDL 前 48 小时发现基线没跑完，靠咖啡和 Agent 奇迹过审。",
+          "flavorEn": "48h before deadline with missing baselines — saved by espresso and agents.",
+          "goals": { "research": 70, "build": 90, "verify": 80 },
+          "rewards": { "exp": 260, "stars": 24, "currency": 1, "rep": 18 }
+        },
+        {
+          "id": "acad_neurips",
+          "tier": 2,
+          "nameZh": "NeurIPS 顶会盲审长跑",
+          "nameEn": "NeurIPS Double-Blind Marathon",
+          "flavorZh": "三张主图改了 19 版，消融表格精确压到第 9 页最后一行。",
+          "flavorEn": "19 revisions of Figure 1; ablation table squeezed to the exact bottom of page 9.",
+          "goals": { "research": 150, "build": 190, "verify": 180 },
+          "rewards": { "exp": 620, "stars": 52, "currency": 1, "rep": 65 }
+        },
+        {
+          "id": "acad_benchmark",
+          "tier": 3,
+          "nameZh": "开源万星 Benchmark 套件",
+          "nameEn": "10K-Star Open Benchmark Suite",
+          "flavorZh": "写完评测脚本才发现大家的 SOTA 都在同一个数据泄漏上过拟合。",
+          "flavorEn": "Discovered every prior SOTA was overfitting the exact same leaked split.",
+          "goals": { "research": 260, "build": 340, "verify": 320 },
+          "rewards": { "exp": 1350, "stars": 110, "currency": 2, "rep": 210 }
+        },
+        {
+          "id": "acad_oral",
+          "tier": 4,
+          "nameZh": "顶会 Oral & Best Paper 冲刺",
+          "nameEn": "Oral & Best Paper Sprint",
+          "flavorZh": "Rebuttal 字字珠玑，连最挑剔的 Reviewer #2 都被你把分数从 3 改成 8。",
+          "flavorEn": "Rebuttal so surgical even Reviewer #2 flipped from Weak Reject to Strong Accept.",
+          "goals": { "research": 420, "build": 520, "verify": 540 },
+          "rewards": { "exp": 2800, "stars": 220, "currency": 3, "rep": 680 }
+        },
+        {
+          "id": "acad_nature",
+          "tier": 5,
+          "nameZh": "Nature 封面跨学科大饼",
+          "nameEn": "Nature Cover Interdisciplinary Moonshot",
+          "flavorZh": "用 AI 统一了三个学院的公式，连顶刊编辑部都在悄悄刷你的主页。",
+          "flavorEn": "Unified three departments' equations — even top-journal editors refreshed your homepage.",
+          "goals": { "research": 680, "build": 820, "verify": 860 },
+          "rewards": { "exp": 5600, "stars": 420, "currency": 4, "rep": 1850 }
+        },
+        {
+          "id": "acad_turing",
+          "tier": 6,
+          "nameZh": "图灵奖级范式革命",
+          "nameEn": "Turing-Scale Paradigm Shift",
+          "flavorZh": "你的论文只有 6 页，但后面十年所有综述都必须从你的公式写起。",
+          "flavorEn": "Only 6 pages long, yet the next decade of surveys begins with your Equation (1).",
+          "goals": { "research": 1100, "build": 1300, "verify": 1350 },
+          "rewards": { "exp": 11000, "stars": 780, "currency": 5, "rep": 5200 }
+        }
+      ]
+    },
+    "industry": {
+      "id": "industry",
+      "icon": "🚀",
+      "accent": "#a78bfa",
+      "nameZh": "工业创业线",
+      "nameEn": "Industry Startup",
+      "taglineZh": "搭 MVP、讲 AI 故事、救线上事故、冲刺敲钟 IPO！",
+      "taglineEn": "Ship MVPs, pitch VCs, put out prod fires, ring the NASDAQ bell!",
+      "currencyIcon": "🚀",
+      "currencyZh": "发布",
+      "currencyEn": "Launches",
+      "repIcon": "💎",
+      "repZh": "估值(M)",
+      "repEn": "Val($M)",
+      "projects": [
+        {
+          "id": "ind_mvp",
+          "tier": 1,
+          "nameZh": "周末黑客松极限 MVP",
+          "nameEn": "Weekend Hackathon MVP",
+          "flavorZh": "周五立项周日上线，后端其实是一堆优雅胶水脚本，但 Demo 丝滑无比。",
+          "flavorEn": "Started Friday, shipped Sunday — held together by duct tape and pure vibes.",
+          "goals": { "research": 65, "build": 95, "verify": 80 },
+          "rewards": { "exp": 260, "stars": 24, "currency": 1, "rep": 2 }
+        },
+        {
+          "id": "ind_seed",
+          "tier": 2,
+          "nameZh": "天使轮 BP 与投资人路演",
+          "nameEn": "Seed-Round Deck & Demo Day",
+          "flavorZh": "把“脚本工具”改叫“多代理自主编排底座”，估值当场翻了三倍。",
+          "flavorEn": "Renamed your script runner to 'Agentic Mesh OS'; valuation tripled on slide 4.",
+          "goals": { "research": 160, "build": 185, "verify": 175 },
+          "rewards": { "exp": 620, "stars": 52, "currency": 1, "rep": 8 }
+        },
+        {
+          "id": "ind_ph",
+          "tier": 3,
+          "nameZh": "Product Hunt 登顶冲榜",
+          "nameEn": "Product Hunt #1 Launch Day",
+          "flavorZh": "凌晨三点盯着流量曲线给服务器临时扩容，热评全是“这居然是一个人做的？”",
+          "flavorEn": "Autoscaling at 3AM while comments ask 'Wait, one dev + agents built this?'",
+          "goals": { "research": 250, "build": 350, "verify": 320 },
+          "rewards": { "exp": 1350, "stars": 110, "currency": 2, "rep": 25 }
+        },
+        {
+          "id": "ind_enterprise",
+          "tier": 4,
+          "nameZh": "大客户私有化部署救火",
+          "nameEn": "Enterprise On-Premise Rescue",
+          "flavorZh": "甲方内网断网还要求 5 分钟部署，靠零依赖架构优雅签下百万年单。",
+          "flavorEn": "Air-gapped bank demanded a 5-min install; your zero-dep binary closed the ARR.",
+          "goals": { "research": 410, "build": 530, "verify": 540 },
+          "rewards": { "exp": 2800, "stars": 220, "currency": 3, "rep": 90 }
+        },
+        {
+          "id": "ind_series_b",
+          "tier": 5,
+          "nameZh": "Series B 独角兽扩张",
+          "nameEn": "Series B Unicorn Scale-Up",
+          "flavorZh": "全公司只有 12 个人却维护着 300 个 Agent 员工，人均产值震惊华尔街。",
+          "flavorEn": "12 humans orchestrating 300 agents — revenue per employee breaks spreadsheets.",
+          "goals": { "research": 680, "build": 820, "verify": 860 },
+          "rewards": { "exp": 5600, "stars": 420, "currency": 4, "rep": 420 }
+        },
+        {
+          "id": "ind_ipo",
+          "tier": 6,
+          "nameZh": "纳斯达克敲钟 IPO",
+          "nameEn": "NASDAQ Bell IPO",
+          "flavorZh": "敲钟那刻你的 Antigravity 侧边栏还在掉金星，顺手点了个暴击。",
+          "flavorEn": "Even while ringing the opening bell, you snuck in a golden starlight crit.",
+          "goals": { "research": 1100, "build": 1300, "verify": 1350 },
+          "rewards": { "exp": 11000, "stars": 780, "currency": 5, "rep": 1500 }
+        }
+      ]
+    }
+  }
+}

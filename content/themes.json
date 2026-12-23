@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "description": "Pluggable elemental background themes mapped to Antigravity model families (Hydrogen, Helium, Carbon, Argon, Neon). Edit keywords or palette colors without touching code.",
+  "elements": [
+    {
+      "id": "hydrogen",
+      "symbol": "H",
+      "atomicNumber": 1,
+      "nameZh": "氢 · 巴尔末星云",
+      "nameEn": "Hydrogen · Balmer Nebula",
+      "shortZh": "氢",
+      "keywords": ["hydrogen"],
+      "accent": "#fb7185",
+      "secondary": "#38bdf8",
+      "dotColor": "rgba(253, 164, 175, 0.5)",
+      "lightAccent": "#e11d48",
+      "lightDotColor": "rgba(225, 29, 72, 0.28)"
+    },
+    {
+      "id": "helium",
+      "symbol": "He",
+      "atomicNumber": 2,
+      "nameZh": "氦 · 太阳日冕",
+      "nameEn": "Helium · Solar Corona",
+      "shortZh": "氦",
+      "keywords": ["helium"],
+      "accent": "#fbbf24",
+      "secondary": "#fde68a",
+      "dotColor": "rgba(253, 224, 71, 0.48)",
+      "lightAccent": "#b45309",
+      "lightDotColor": "rgba(180, 83, 9, 0.28)"
+    },
+    {
+      "id": "carbon",
+      "symbol": "C",
+      "atomicNumber": 6,
+      "nameZh": "碳 · 石墨烯晶格",
+      "nameEn": "Carbon · Graphene Lattice",
+      "shortZh": "碳",
+      "keywords": ["carbon"],
+      "accent": "#34d399",
+      "secondary": "#94a3b8",
+      "dotColor": "rgba(167, 243, 208, 0.44)",
+      "lightAccent": "#047857",
+      "lightDotColor": "rgba(5, 150, 105, 0.26)"
+    },
+    {
+      "id": "argon",
+      "symbol": "Ar",
+      "atomicNumber": 18,
+      "nameZh": "氩 · 冷蓝等离子",
+      "nameEn": "Argon · Cold Plasma",
+      "shortZh": "氩",
+      "keywords": ["argon"],
+      "accent": "#818cf8",
+      "secondary": "#38bdf8",
+      "dotColor": "rgba(165, 180, 252, 0.52)",
+      "lightAccent": "#4338ca",
+      "lightDotColor": "rgba(67, 56, 202, 0.26)"
+    },
+    {
+      "id": "neon",
+      "symbol": "Ne",
+      "atomicNumber": 10,
+      "nameZh": "氖 · 炽红辉光",
+      "nameEn": "Neon · Emission Horizon",
+      "shortZh": "氖",
+      "keywords": ["neon"],
+      "accent": "#fb923c",
+      "secondary": "#f43f5e",
+      "dotColor": "rgba(253, 186, 116, 0.48)",
+      "lightAccent": "#c2410c",
+      "lightDotColor": "rgba(194, 65, 12, 0.28)"
+    }
+  ]
+}

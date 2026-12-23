@@ -1,0 +1,1685 @@
+{
+  "sets": [
+    {
+      "id": "paper_mill",
+      "tier": 1,
+      "nameZh": "顶会缝合流水线",
+      "nameEn": "Paper Mill Set",
+      "bonus2": {
+        "expMult": 0.163,
+        "critBonus": 0.085,
+        "goldChance": 0.022,
+        "starMult": 0.05
+      },
+      "bonus3": {
+        "expMult": 0.358,
+        "workMult": 0.13,
+        "critBonus": 0.187,
+        "goldChance": 0.048,
+        "agDuration": 0.3,
+        "starMult": 0.11,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "indie_printer",
+      "tier": 1,
+      "nameZh": "独立开发者印钞机",
+      "nameEn": "Indie Printer Set",
+      "bonus2": {
+        "expMult": 0.182,
+        "workMult": 0.078,
+        "agDuration": 0.2,
+        "starMult": 0.056
+      },
+      "bonus3": {
+        "expMult": 0.39,
+        "workMult": 0.163,
+        "critBonus": 0.153,
+        "goldChance": 0.04,
+        "agDuration": 0.4,
+        "starMult": 0.12,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "iron_guard",
+      "tier": 1,
+      "nameZh": "防删库铁桶阵",
+      "nameEn": "Iron Guard Set",
+      "bonus2": {
+        "expMult": 0.065,
+        "agDuration": 1.5,
+        "magnetPx": 12,
+        "starMult": 0.02
+      },
+      "bonus3": {
+        "expMult": 0.182,
+        "critBonus": 0.102,
+        "goldChance": 0.026,
+        "agDuration": 2.9,
+        "magnetPx": 22,
+        "starMult": 0.056,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "hybrid_baron",
+      "tier": 1,
+      "nameZh": "产学研双栖学阀",
+      "nameEn": "Hybrid Baron Set",
+      "bonus2": {
+        "expMult": 0.234,
+        "workMult": 0.117,
+        "critBonus": 0.102,
+        "goldChance": 0.026,
+        "agDuration": 0.3,
+        "starMult": 0.072
+      },
+      "bonus3": {
+        "expMult": 0.552,
+        "workMult": 0.227,
+        "critBonus": 0.221,
+        "goldChance": 0.057,
+        "agDuration": 1.1,
+        "magnetPx": 8,
+        "starMult": 0.17,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "robotics_lab",
+      "tier": 2,
+      "nameZh": "具身硬核实验室",
+      "nameEn": "Robotics Lab Set",
+      "bonus2": {
+        "expMult": 0.195,
+        "workMult": 0.091,
+        "agDuration": 0.2,
+        "starMult": 0.06
+      },
+      "bonus3": {
+        "expMult": 0.442,
+        "workMult": 0.169,
+        "critBonus": 0.17,
+        "goldChance": 0.044,
+        "agDuration": 0.4,
+        "starMult": 0.136,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "wetlab_cns",
+      "tier": 2,
+      "nameZh": "CNS 湿实验玄学阵",
+      "nameEn": "Wetlab Cover Set",
+      "bonus2": {
+        "expMult": 0.208,
+        "agDuration": 1.0,
+        "magnetPx": 8,
+        "starMult": 0.064
+      },
+      "bonus3": {
+        "expMult": 0.468,
+        "critBonus": 0.187,
+        "goldChance": 0.048,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.144,
+        "mechanic": "starSplit"
+      }
+    },
+    {
+      "id": "silicon_vc",
+      "tier": 2,
+      "nameZh": "硅谷融资造梦机",
+      "nameEn": "Silicon VC Set",
+      "bonus2": {
+        "expMult": 0.221,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.068
+      },
+      "bonus3": {
+        "expMult": 0.494,
+        "workMult": 0.182,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "agDuration": 0.4,
+        "starMult": 0.152,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "quant_hft",
+      "tier": 2,
+      "nameZh": "量化高频印钞阵",
+      "nameEn": "Quant HFT Set",
+      "bonus2": {
+        "expMult": 0.169,
+        "workMult": 0.169,
+        "agDuration": 0.4,
+        "starMult": 0.052
+      },
+      "bonus3": {
+        "expMult": 0.507,
+        "workMult": 0.273,
+        "critBonus": 0.238,
+        "goldChance": 0.062,
+        "agDuration": 1.1,
+        "magnetPx": 8,
+        "starMult": 0.156,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "overleaf_alchemy",
+      "tier": 3,
+      "nameZh": "Overleaf 截稿炼金阵",
+      "nameEn": "Overleaf Alchemy Set",
+      "bonus2": {
+        "expMult": 0.182,
+        "workMult": 0.091,
+        "agDuration": 0.2,
+        "starMult": 0.056
+      },
+      "bonus3": {
+        "expMult": 0.416,
+        "workMult": 0.182,
+        "critBonus": 0.153,
+        "goldChance": 0.04,
+        "agDuration": 0.4,
+        "starMult": 0.128,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "slurm_mafia",
+      "tier": 3,
+      "nameZh": "Slurm 算力抢卡帮",
+      "nameEn": "Slurm Mafia Set",
+      "bonus2": {
+        "expMult": 0.13,
+        "workMult": 0.156,
+        "agDuration": 0.4,
+        "starMult": 0.04
+      },
+      "bonus3": {
+        "expMult": 0.377,
+        "workMult": 0.299,
+        "critBonus": 0.153,
+        "goldChance": 0.04,
+        "agDuration": 0.7,
+        "starMult": 0.116,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "rebuttal_dojo",
+      "tier": 3,
+      "nameZh": "OpenReview 太极道馆",
+      "nameEn": "Rebuttal Dojo Set",
+      "bonus2": {
+        "expMult": 0.195,
+        "agDuration": 0.9,
+        "magnetPx": 7,
+        "starMult": 0.06
+      },
+      "bonus3": {
+        "expMult": 0.455,
+        "critBonus": 0.187,
+        "goldChance": 0.048,
+        "agDuration": 1.6,
+        "magnetPx": 13,
+        "starMult": 0.14,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "ros2_armory",
+      "tier": 3,
+      "nameZh": "具身真机防炸军械库",
+      "nameEn": "ROS2 Armory Set",
+      "bonus2": {
+        "expMult": 0.182,
+        "agDuration": 1.0,
+        "magnetPx": 8,
+        "starMult": 0.056
+      },
+      "bonus3": {
+        "expMult": 0.429,
+        "workMult": 0.156,
+        "agDuration": 1.9,
+        "magnetPx": 14,
+        "starMult": 0.132,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "confocal_prism",
+      "tier": 4,
+      "nameZh": "单细胞星空实验室",
+      "nameEn": "Confocal Prism Set",
+      "bonus2": {
+        "expMult": 0.208,
+        "critBonus": 0.102,
+        "goldChance": 0.026,
+        "starMult": 0.064
+      },
+      "bonus3": {
+        "expMult": 0.481,
+        "workMult": 0.13,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "agDuration": 0.3,
+        "starMult": 0.148,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "tapeout_shrine",
+      "tier": 4,
+      "nameZh": "一次流片封神祠堂",
+      "nameEn": "Tapeout Shrine Set",
+      "bonus2": {
+        "expMult": 0.195,
+        "agDuration": 1.1,
+        "magnetPx": 8,
+        "starMult": 0.06
+      },
+      "bonus3": {
+        "expMult": 0.468,
+        "workMult": 0.156,
+        "agDuration": 2.0,
+        "magnetPx": 15,
+        "starMult": 0.144,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "lean4_monastery",
+      "tier": 4,
+      "nameZh": "形式化数学修道院",
+      "nameEn": "Lean4 Monastery Set",
+      "bonus2": {
+        "expMult": 0.221,
+        "agDuration": 1.2,
+        "magnetPx": 9,
+        "starMult": 0.068
+      },
+      "bonus3": {
+        "expMult": 0.507,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "agDuration": 2.1,
+        "magnetPx": 16,
+        "starMult": 0.156,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "stata_stars",
+      "tier": 4,
+      "nameZh": "三颗星号计量神坛",
+      "nameEn": "Stata Stars Set",
+      "bonus2": {
+        "expMult": 0.208,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.064
+      },
+      "bonus3": {
+        "expMult": 0.494,
+        "workMult": 0.143,
+        "critBonus": 0.221,
+        "goldChance": 0.057,
+        "agDuration": 0.4,
+        "starMult": 0.152,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "yc_rocket",
+      "tier": 5,
+      "nameZh": "YC 路演增长火箭",
+      "nameEn": "YC Rocket Set",
+      "bonus2": {
+        "expMult": 0.182,
+        "workMult": 0.169,
+        "agDuration": 0.4,
+        "starMult": 0.056
+      },
+      "bonus3": {
+        "expMult": 0.481,
+        "workMult": 0.286,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "agDuration": 0.7,
+        "starMult": 0.148,
+        "mechanic": "harvestResonance"
+      }
+    },
+    {
+      "id": "ev_cockpit",
+      "tier": 5,
+      "nameZh": "遥遥领先智驾矩阵",
+      "nameEn": "EV Cockpit Set",
+      "bonus2": {
+        "expMult": 0.221,
+        "workMult": 0.13,
+        "agDuration": 0.3,
+        "starMult": 0.068
+      },
+      "bonus3": {
+        "expMult": 0.52,
+        "workMult": 0.234,
+        "agDuration": 1.3,
+        "magnetPx": 10,
+        "starMult": 0.16,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "gacha_mint",
+      "tier": 5,
+      "nameZh": "畅销榜霸榜流水阵",
+      "nameEn": "Gacha Mint Set",
+      "bonus2": {
+        "expMult": 0.234,
+        "critBonus": 0.136,
+        "goldChance": 0.035,
+        "starMult": 0.072
+      },
+      "bonus3": {
+        "expMult": 0.546,
+        "workMult": 0.169,
+        "critBonus": 0.255,
+        "goldChance": 0.066,
+        "agDuration": 0.4,
+        "starMult": 0.168,
+        "mechanic": "starSplit"
+      }
+    },
+    {
+      "id": "hft_microwave",
+      "tier": 5,
+      "nameZh": "洲际微波光速套利阵",
+      "nameEn": "HFT Microwave Set",
+      "bonus2": {
+        "workMult": 0.208,
+        "critBonus": 0.136,
+        "goldChance": 0.035,
+        "agDuration": 0.5
+      },
+      "bonus3": {
+        "expMult": 0.559,
+        "workMult": 0.364,
+        "critBonus": 0.272,
+        "goldChance": 0.07,
+        "agDuration": 0.9,
+        "starMult": 0.172,
+        "mechanic": "botCrit"
+      }
+    },
+    {
+      "id": "scada_lighthouse",
+      "tier": 6,
+      "nameZh": "黑灯灯塔工厂中枢",
+      "nameEn": "SCADA Lighthouse Set",
+      "bonus2": {
+        "expMult": 0.221,
+        "agDuration": 1.3,
+        "magnetPx": 10,
+        "starMult": 0.068
+      },
+      "bonus3": {
+        "expMult": 0.546,
+        "workMult": 0.195,
+        "agDuration": 2.2,
+        "magnetPx": 17,
+        "starMult": 0.168,
+        "mechanic": "bugOverclock"
+      }
+    },
+    {
+      "id": "mcn_factory",
+      "tier": 6,
+      "nameZh": "AI 短片梦工厂",
+      "nameEn": "Video Studio Set",
+      "bonus2": {
+        "expMult": 0.221,
+        "workMult": 0.195,
+        "agDuration": 0.5,
+        "starMult": 0.068
+      },
+      "bonus3": {
+        "expMult": 0.572,
+        "workMult": 0.338,
+        "critBonus": 0.238,
+        "goldChance": 0.062,
+        "agDuration": 0.8,
+        "starMult": 0.176,
+        "mechanic": "starSplit"
+      }
+    },
+    {
+      "id": "polymath_bridge",
+      "tier": 6,
+      "nameZh": "产学研降维打击套",
+      "nameEn": "Polymath Bridge Set",
+      "bonus2": {
+        "expMult": 0.273,
+        "workMult": 0.221,
+        "agDuration": 0.5,
+        "starMult": 0.084
+      },
+      "bonus3": {
+        "expMult": 0.683,
+        "workMult": 0.39,
+        "critBonus": 0.272,
+        "goldChance": 0.07,
+        "agDuration": 1.0,
+        "starMult": 0.21,
+        "mechanic": "domainSplash"
+      }
+    },
+    {
+      "id": "dyson_singularity",
+      "tier": 6,
+      "nameZh": "戴森球奇点终极套",
+      "nameEn": "Dyson Singularity Set",
+      "bonus2": {
+        "expMult": 0.39,
+        "workMult": 0.293,
+        "agDuration": 0.7,
+        "starMult": 0.12
+      },
+      "bonus3": {
+        "expMult": 0.943,
+        "workMult": 0.552,
+        "critBonus": 0.34,
+        "goldChance": 0.088,
+        "agDuration": 1.6,
+        "magnetPx": 13,
+        "starMult": 0.29,
+        "mechanics": [
+          "starSplit",
+          "harvestResonance"
+        ]
+      }
+    }
+  ],
+  "mcps": [
+    {
+      "id": "mcp_arxiv_watcher",
+      "name": "arxiv-scoop-watcher",
+      "setId": "paper_mill",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 24,
+      "costRep": 0,
+      "descZh": "实时盯盘 arXiv 新论文，防撞车并顺手偷师新标题。",
+      "descEn": "Synergy module for Paper Mill set.",
+      "effects": {
+        "expMult": 0.08,
+        "workMult": 0.04
+      }
+    },
+    {
+      "id": "mcp_latex_polisher",
+      "name": "latex-teaser-polisher",
+      "setId": "paper_mill",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 32,
+      "costRep": 0,
+      "descZh": "自动把平平无奇的曲线拉大纵坐标轴，看起来像暴涨 10 个点。",
+      "descEn": "Synergy module for Paper Mill set.",
+      "effects": {
+        "expMult": 0.1,
+        "critBonus": 0.068,
+        "goldChance": 0.018
+      }
+    },
+    {
+      "id": "mcp_slurm_sniper",
+      "name": "slurm-gpu-sniper",
+      "setId": "paper_mill",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 40,
+      "costRep": 0,
+      "descZh": "毫秒级抢占实验室空闲 A100，附带自动抢占同门排队位置功能。",
+      "descEn": "Synergy module for Paper Mill set.",
+      "effects": {
+        "workMult": 0.125
+      }
+    },
+    {
+      "id": "mcp_headless_browser",
+      "name": "headless-browser-qa",
+      "setId": "indie_printer",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 24,
+      "costRep": 0,
+      "descZh": "自动打开页面点点看有没有白屏，顺便截几张好看的官网配图。",
+      "descEn": "Synergy module for Indie Printer set.",
+      "effects": {
+        "expMult": 0.075,
+        "agDuration": 0.6,
+        "magnetPx": 4
+      }
+    },
+    {
+      "id": "mcp_x_autoposter",
+      "name": "x-hype-autoposter",
+      "setId": "indie_printer",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 32,
+      "costRep": 0,
+      "descZh": "每完成一个 Commit 自动发推喊“Build in Public Day 47 🚀”。",
+      "descEn": "Synergy module for Indie Printer set.",
+      "effects": {
+        "expMult": 0.11,
+        "critBonus": 0.085,
+        "goldChance": 0.022
+      }
+    },
+    {
+      "id": "mcp_stripe_hook",
+      "name": "stripe-mrr-webhook",
+      "setId": "indie_printer",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 40,
+      "costRep": 0,
+      "descZh": "给任何 30 行脚本秒接 $29/月订阅墙，变现效率拉满。",
+      "descEn": "Synergy module for Indie Printer set.",
+      "effects": {
+        "expMult": 0.14,
+        "workMult": 0.06
+      }
+    },
+    {
+      "id": "mcp_git_snapshot",
+      "name": "git-timemachine-guard",
+      "setId": "iron_guard",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 24,
+      "costRep": 0,
+      "descZh": "每次改文件前自动打快照，彻底治好 Agent 手滑删库焦虑。",
+      "descEn": "Synergy module for Iron Guard set.",
+      "effects": {
+        "agDuration": 1.2,
+        "magnetPx": 9
+      }
+    },
+    {
+      "id": "mcp_auto_compact",
+      "name": "context-auto-compactor",
+      "setId": "iron_guard",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 32,
+      "costRep": 0,
+      "descZh": "上下文快腐烂时自动蒸馏摘要，大幅拉长稳定挂机时间。",
+      "descEn": "Synergy module for Iron Guard set.",
+      "effects": {
+        "workMult": 0.06,
+        "agDuration": 1.3,
+        "magnetPx": 10
+      }
+    },
+    {
+      "id": "mcp_eval_harness",
+      "name": "strict-eval-sandbox",
+      "setId": "iron_guard",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 40,
+      "costRep": 0,
+      "descZh": "隔离测试集与生产库，顺手把审稿人的复现质疑提前堵死。",
+      "descEn": "Synergy module for Iron Guard set.",
+      "effects": {
+        "expMult": 0.07,
+        "critBonus": 0.102,
+        "goldChance": 0.026,
+        "agDuration": 1.1,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "mcp_citation_ring",
+      "name": "citation-network-sync",
+      "setId": "hybrid_baron",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 24,
+      "costRep": 0,
+      "descZh": "学术社交图谱自动同步：精准把握审稿圈口味与热词趋势。",
+      "descEn": "Synergy module for Hybrid Baron set.",
+      "effects": {
+        "expMult": 0.13,
+        "critBonus": 0.102,
+        "goldChance": 0.026
+      }
+    },
+    {
+      "id": "mcp_overleaf_squeezer",
+      "name": "overleaf-vspace-wizard",
+      "setId": "hybrid_baron",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 32,
+      "costRep": 0,
+      "descZh": "自动把 11 页草稿无痛压进 9 页顶会限额，同时顺手修完 BibTeX 报错。",
+      "descEn": "Synergy module for Hybrid Baron set.",
+      "effects": {
+        "workMult": 0.13,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "mcp_vc_warm_intro",
+      "name": "vc-warm-intro-bridge",
+      "setId": "hybrid_baron",
+      "tier": 1,
+      "rarity": "common",
+      "costStars": 40,
+      "costRep": 0,
+      "descZh": "顶会茶歇直接对接硅谷合伙人，把一篇论文瞬间转化成种子轮支票。",
+      "descEn": "Synergy module for Hybrid Baron set.",
+      "effects": {
+        "expMult": 0.17,
+        "workMult": 0.09,
+        "critBonus": 0.119,
+        "goldChance": 0.031
+      }
+    },
+    {
+      "id": "mcp_mujoco_bridge",
+      "name": "mujoco-sim2real-bridge",
+      "setId": "robotics_lab",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 40,
+      "costRep": 12,
+      "descZh": "一键同步仿真关节参数到真机总线，减少一半冒烟概率。",
+      "descEn": "Synergy module for Robotics Lab set.",
+      "effects": {
+        "expMult": 0.1,
+        "workMult": 0.06
+      }
+    },
+    {
+      "id": "mcp_oscilloscope_mcp",
+      "name": "oscilloscope-pid-tuner",
+      "setId": "robotics_lab",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 56,
+      "costRep": 12,
+      "descZh": "自动扫频压制舵机震荡，保住实验室每一个紫砂壶。",
+      "descEn": "Synergy module for Robotics Lab set.",
+      "effects": {
+        "expMult": 0.09,
+        "agDuration": 1.1,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "mcp_ffmpeg_cherry",
+      "name": "ffmpeg-bestvideo-cutter",
+      "setId": "robotics_lab",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 72,
+      "costRep": 12,
+      "descZh": "AI 自动从 100 次失败里精准裁出 5 秒完美演示片段。",
+      "descEn": "Synergy module for Robotics Lab set.",
+      "effects": {
+        "expMult": 0.14,
+        "critBonus": 0.119,
+        "goldChance": 0.031
+      }
+    },
+    {
+      "id": "mcp_blot_aligner",
+      "name": "western-blot-auto-crop",
+      "setId": "wetlab_cns",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 40,
+      "costRep": 12,
+      "descZh": "自动对齐最美观的四条泳道并生成高分期刊排版。",
+      "descEn": "Synergy module for Wetlab Cns set.",
+      "effects": {
+        "expMult": 0.11,
+        "critBonus": 0.085,
+        "goldChance": 0.022
+      }
+    },
+    {
+      "id": "mcp_pvalue_radar",
+      "name": "pvalue-0049-seeker",
+      "setId": "wetlab_cns",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 56,
+      "costRep": 12,
+      "descZh": "智能识别离群样本与显著性星号，冲刺 p < 0.05。",
+      "descEn": "Synergy module for Wetlab Cns set.",
+      "effects": {
+        "expMult": 0.13,
+        "workMult": 0.07
+      }
+    },
+    {
+      "id": "mcp_clean_hood",
+      "name": "sterile-hood-guardian",
+      "setId": "wetlab_cns",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 72,
+      "costRep": 12,
+      "descZh": "24 小时监控培养箱防真菌污染，守护原代细胞。",
+      "descEn": "Synergy module for Wetlab Cns set.",
+      "effects": {
+        "expMult": 0.08,
+        "agDuration": 1.5,
+        "magnetPx": 12
+      }
+    },
+    {
+      "id": "mcp_tam_inflator",
+      "name": "tam-84trillion-deck",
+      "setId": "silicon_vc",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 40,
+      "costRep": 12,
+      "descZh": "自动把小工具市场规模映射到全球 GDP，VC 眼前一亮。",
+      "descEn": "Synergy module for Silicon Vc set.",
+      "effects": {
+        "expMult": 0.13,
+        "critBonus": 0.102,
+        "goldChance": 0.026
+      }
+    },
+    {
+      "id": "mcp_keynote_hype",
+      "name": "keynote-3hour-prompter",
+      "setId": "silicon_vc",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 56,
+      "costRep": 12,
+      "descZh": "全自动生成 280 页发布会对比图与停顿掌声提示。",
+      "descEn": "Synergy module for Silicon Vc set.",
+      "effects": {
+        "expMult": 0.14,
+        "workMult": 0.1
+      }
+    },
+    {
+      "id": "mcp_viral_hook_ai",
+      "name": "hook-3sec-ab-tester",
+      "setId": "silicon_vc",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 72,
+      "costRep": 12,
+      "descZh": "实时 A/B 测试震惊体标题与黄金 3 秒钩子，爆款不断。",
+      "descEn": "Synergy module for Silicon Vc set.",
+      "effects": {
+        "workMult": 0.12,
+        "critBonus": 0.136,
+        "goldChance": 0.035
+      }
+    },
+    {
+      "id": "mcp_tick_bypass",
+      "name": "kernel-bypass-890ns",
+      "setId": "quant_hft",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 40,
+      "costRep": 12,
+      "descZh": "绕过操作系统协议栈，把单轮执行延迟砍到极致。",
+      "descEn": "Synergy module for Quant Hft set.",
+      "effects": {
+        "expMult": 0.1,
+        "workMult": 0.15
+      }
+    },
+    {
+      "id": "mcp_alpha_miner",
+      "name": "genetic-alpha-miner",
+      "setId": "quant_hft",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 56,
+      "costRep": 12,
+      "descZh": "自动挖掘 300 组高夏普因子，暴击频率显著飙升。",
+      "descEn": "Synergy module for Quant Hft set.",
+      "effects": {
+        "expMult": 0.17,
+        "critBonus": 0.153,
+        "goldChance": 0.04
+      }
+    },
+    {
+      "id": "mcp_circuit_breaker",
+      "name": "hard-kill-switch-guard",
+      "setId": "quant_hft",
+      "tier": 2,
+      "rarity": "rare",
+      "costStars": 72,
+      "costRep": 12,
+      "descZh": "实盘异常瞬间物理熔断，从此不怕风控总监拔网线。",
+      "descEn": "Synergy module for Quant Hft set.",
+      "effects": {
+        "expMult": 0.11,
+        "agDuration": 1.8,
+        "magnetPx": 13
+      }
+    },
+    {
+      "id": "mcp_vspace_squeezer",
+      "name": "latex-vspace-squeezer",
+      "setId": "overleaf_alchemy",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 65,
+      "costRep": 24,
+      "descZh": "自动微调段间距，11 页论文无损塞进 9 页红线。",
+      "descEn": "Synergy module for Overleaf Alchemy set.",
+      "effects": {
+        "expMult": 0.08,
+        "workMult": 0.07
+      }
+    },
+    {
+      "id": "mcp_bib_dedup",
+      "name": "bibtex-dedup-doctor",
+      "setId": "overleaf_alchemy",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 89,
+      "costRep": 24,
+      "descZh": "一键消灭 37 个 undefined citation 与重复参考文献。",
+      "descEn": "Synergy module for Overleaf Alchemy set.",
+      "effects": {
+        "expMult": 0.09,
+        "agDuration": 0.8,
+        "magnetPx": 6
+      }
+    },
+    {
+      "id": "mcp_fig_vector",
+      "name": "tikz-vector-beautifier",
+      "setId": "overleaf_alchemy",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 113,
+      "costRep": 24,
+      "descZh": "自动重绘顶会级矢量插图，审稿人一看就给高分。",
+      "descEn": "Synergy module for Overleaf Alchemy set.",
+      "effects": {
+        "expMult": 0.11,
+        "critBonus": 0.085,
+        "goldChance": 0.022
+      }
+    },
+    {
+      "id": "mcp_sinfo_radar",
+      "name": "sinfo-3am-gap-radar",
+      "setId": "slurm_mafia",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 65,
+      "costRep": 24,
+      "descZh": "毫秒捕捉凌晨空卡节点，永远排在队首。",
+      "descEn": "Synergy module for Slurm Mafia set.",
+      "effects": {
+        "expMult": 0.07,
+        "workMult": 0.1
+      }
+    },
+    {
+      "id": "mcp_triton_fuse",
+      "name": "triton-kernel-fuser",
+      "setId": "slurm_mafia",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 89,
+      "costRep": 24,
+      "descZh": "算子融合压榨最后一滴 Tensor Core 吞吐。",
+      "descEn": "Synergy module for Slurm Mafia set.",
+      "effects": {
+        "expMult": 0.1,
+        "workMult": 0.12
+      }
+    },
+    {
+      "id": "mcp_ckpt_immortal",
+      "name": "async-ckpt-immortal",
+      "setId": "slurm_mafia",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 113,
+      "costRep": 24,
+      "descZh": "后台无感异步保存权重，彻底告别 Epoch 99 OOM。",
+      "descEn": "Synergy module for Slurm Mafia set.",
+      "effects": {
+        "expMult": 0.11,
+        "agDuration": 1.3,
+        "magnetPx": 10
+      }
+    },
+    {
+      "id": "mcp_politeness_amp",
+      "name": "rebuttal-politeness-amp",
+      "setId": "rebuttal_dojo",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 65,
+      "costRep": 24,
+      "descZh": "把任何吐槽瞬间转译成诚恳儒雅的学术赞美。",
+      "descEn": "Synergy module for Rebuttal Dojo set.",
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 0.9,
+        "magnetPx": 7
+      }
+    },
+    {
+      "id": "mcp_ablation_gen",
+      "name": "overnight-ablation-bot",
+      "setId": "rebuttal_dojo",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 89,
+      "costRep": 24,
+      "descZh": "24 小时内自动补齐 4 组审稿人点名的消融表。",
+      "descEn": "Synergy module for Rebuttal Dojo set.",
+      "effects": {
+        "expMult": 0.12,
+        "workMult": 0.09
+      }
+    },
+    {
+      "id": "mcp_ac_whisper",
+      "name": "meta-review-highlighter",
+      "setId": "rebuttal_dojo",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 113,
+      "costRep": 24,
+      "descZh": "把全部亮点浓缩成 3 行加粗摘要喂给 Area Chair。",
+      "descEn": "Synergy module for Rebuttal Dojo set.",
+      "effects": {
+        "expMult": 0.14,
+        "critBonus": 0.119,
+        "goldChance": 0.031
+      }
+    },
+    {
+      "id": "mcp_tf_healer",
+      "name": "ros2-tf-tree-healer",
+      "setId": "ros2_armory",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 65,
+      "costRep": 24,
+      "descZh": "自动对齐所有节点时间戳，根治机械臂飞天幻觉。",
+      "descEn": "Synergy module for Ros2 Armory set.",
+      "effects": {
+        "workMult": 0.08,
+        "agDuration": 1.0,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "mcp_handeye_cal",
+      "name": "handeye-subpixel-calib",
+      "setId": "ros2_armory",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 89,
+      "costRep": 24,
+      "descZh": "手眼标定误差压到 0.19px，抓取成功率起飞。",
+      "descEn": "Synergy module for Ros2 Armory set.",
+      "effects": {
+        "expMult": 0.12,
+        "critBonus": 0.102,
+        "goldChance": 0.026
+      }
+    },
+    {
+      "id": "mcp_lipo_shield",
+      "name": "bms-6s-antipuff-guard",
+      "setId": "ros2_armory",
+      "tier": 3,
+      "rarity": "rare",
+      "costStars": 113,
+      "costRep": 24,
+      "descZh": "实时监控单体电芯压差，永远拒绝防爆小枕头。",
+      "descEn": "Synergy module for Ros2 Armory set.",
+      "effects": {
+        "expMult": 0.1,
+        "agDuration": 1.5,
+        "magnetPx": 12
+      }
+    },
+    {
+      "id": "mcp_umap_painter",
+      "name": "seurat-macaron-painter",
+      "setId": "confocal_prism",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 108,
+      "costRep": 48,
+      "descZh": "一键套用 Nature 封面低饱和神级配色方案。",
+      "descEn": "Synergy module for Confocal Prism set.",
+      "effects": {
+        "expMult": 0.11,
+        "critBonus": 0.085,
+        "goldChance": 0.022,
+        "starMult": 0.044
+      }
+    },
+    {
+      "id": "mcp_primer_tune",
+      "name": "qpcr-singlepeak-tuner",
+      "setId": "confocal_prism",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 140,
+      "costRep": 48,
+      "descZh": "引物设计精准对齐退火温度，熔解曲线单峰丝滑。",
+      "descEn": "Synergy module for Confocal Prism set.",
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 1.0,
+        "magnetPx": 8,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_co2_pager",
+      "name": "incubator-co2-sms-guard",
+      "setId": "confocal_prism",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 172,
+      "costRep": 48,
+      "descZh": "培养箱缺气缺水秒发微信警报，守护原代细胞。",
+      "descEn": "Synergy module for Confocal Prism set.",
+      "effects": {
+        "expMult": 0.11,
+        "agDuration": 1.4,
+        "magnetPx": 11,
+        "starMult": 0.044
+      }
+    },
+    {
+      "id": "mcp_wns_closer",
+      "name": "vivado-wns-green-magic",
+      "setId": "tapeout_shrine",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 108,
+      "costRep": 48,
+      "descZh": "自动 Retiming 与换种子，把 -0.003ns 拉成 +0.001ns。",
+      "descEn": "Synergy module for Tapeout Shrine set.",
+      "effects": {
+        "expMult": 0.12,
+        "workMult": 0.09,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_spi_decoder",
+      "name": "saleae-bus-auto-debug",
+      "setId": "tapeout_shrine",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 140,
+      "costRep": 48,
+      "descZh": "三秒抓出反相 CS 引脚与跨时钟域亚稳态隐患。",
+      "descEn": "Synergy module for Tapeout Shrine set.",
+      "effects": {
+        "expMult": 0.11,
+        "agDuration": 1.2,
+        "magnetPx": 9,
+        "starMult": 0.044
+      }
+    },
+    {
+      "id": "mcp_drc_blesser",
+      "name": "gdsii-drc-lvs-cleanser",
+      "setId": "tapeout_shrine",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 172,
+      "costRep": 48,
+      "descZh": "流片前清零全部 DRC/LVS 报错，回板即亮 IDCODE。",
+      "descEn": "Synergy module for Tapeout Shrine set.",
+      "effects": {
+        "expMult": 0.14,
+        "agDuration": 1.3,
+        "magnetPx": 10,
+        "starMult": 0.056
+      }
+    },
+    {
+      "id": "mcp_sorry_slayer",
+      "name": "lean4-sorry-eliminator",
+      "setId": "lean4_monastery",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 108,
+      "costRep": 48,
+      "descZh": "自动搜索 tactic 补完引理证明，消灭最后一个 sorry。",
+      "descEn": "Synergy module for Lean4 Monastery set.",
+      "effects": {
+        "expMult": 0.13,
+        "agDuration": 1.1,
+        "magnetPx": 8,
+        "starMult": 0.052
+      }
+    },
+    {
+      "id": "mcp_counterex_bot",
+      "name": "matrix-counterex-fuzzer",
+      "setId": "lean4_monastery",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 140,
+      "costRep": 48,
+      "descZh": "万次随机矩阵验算提前抓出反例，永不社死撤稿。",
+      "descEn": "Synergy module for Lean4 Monastery set.",
+      "effects": {
+        "expMult": 0.11,
+        "agDuration": 1.4,
+        "magnetPx": 11,
+        "starMult": 0.044
+      }
+    },
+    {
+      "id": "mcp_tikz_cd",
+      "name": "category-tikz-artist",
+      "setId": "lean4_monastery",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 172,
+      "costRep": 48,
+      "descZh": "绘制赏心悦目的交换图，优雅标注“留作读者习题”。",
+      "descEn": "Synergy module for Lean4 Monastery set.",
+      "effects": {
+        "expMult": 0.15,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "mcp_did_drawer",
+      "name": "did-parallel-trend-bot",
+      "setId": "stata_stars",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 108,
+      "costRep": 48,
+      "descZh": "画出政策前全踩零线、政策后冲天的教科书趋势图。",
+      "descEn": "Synergy module for Stata Stars set.",
+      "effects": {
+        "expMult": 0.12,
+        "critBonus": 0.102,
+        "goldChance": 0.026,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_placebo_500",
+      "name": "placebo-500x-spinner",
+      "setId": "stata_stars",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 140,
+      "costRep": 48,
+      "descZh": "自动跑满 500 次随机安慰剂检验，稳健性无懈可击。",
+      "descEn": "Synergy module for Stata Stars set.",
+      "effects": {
+        "expMult": 0.13,
+        "agDuration": 1.0,
+        "magnetPx": 8,
+        "starMult": 0.052
+      }
+    },
+    {
+      "id": "mcp_redpacket_qc",
+      "name": "survey-bot-filter-pro",
+      "setId": "stata_stars",
+      "tier": 4,
+      "rarity": "epic",
+      "costStars": 172,
+      "costRep": 48,
+      "descZh": "剔除 3 秒红包羊毛党，把问卷信效度拉到 0.91。",
+      "descEn": "Synergy module for Stata Stars set.",
+      "effects": {
+        "expMult": 0.13,
+        "workMult": 0.1,
+        "starMult": 0.052
+      }
+    },
+    {
+      "id": "mcp_ph_launch",
+      "name": "producthunt-day1-swarm",
+      "setId": "yc_rocket",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 178,
+      "costRep": 96,
+      "descZh": "首发日精准卡点冲榜，稳稳拿下今日第一徽章。",
+      "descEn": "Synergy module for Yc Rocket set.",
+      "effects": {
+        "expMult": 0.12,
+        "workMult": 0.11,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_redis_cache",
+      "name": "llm-semantic-cache-pro",
+      "setId": "yc_rocket",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 218,
+      "costRep": 96,
+      "descZh": "语义缓存砍掉 68% API 账单，延长三倍现金跑道。",
+      "descEn": "Synergy module for Yc Rocket set.",
+      "effects": {
+        "workMult": 0.12,
+        "agDuration": 1.1,
+        "magnetPx": 8
+      }
+    },
+    {
+      "id": "mcp_aws_budget",
+      "name": "aws-bill-circuit-guard",
+      "setId": "yc_rocket",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 258,
+      "costRep": 96,
+      "descZh": "防忘关 H100 实例与天价 NAT 网关，守住救命钱。",
+      "descEn": "Synergy module for Yc Rocket set.",
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 1.6,
+        "magnetPx": 13,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_bev_truck",
+      "name": "bev-flatbed-light-filter",
+      "setId": "ev_cockpit",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 178,
+      "costRep": 96,
+      "descZh": "彻底分清路边红绿灯与大货车拉着的 14 个灯。",
+      "descEn": "Synergy module for Ev Cockpit set.",
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 1.3,
+        "magnetPx": 10,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_ota_ab",
+      "name": "ecu-ab-slot-rollback",
+      "setId": "ev_cockpit",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 218,
+      "costRep": 96,
+      "descZh": "双分区无感 OTA 升级，再也不卡 99% 变砖。",
+      "descEn": "Synergy module for Ev Cockpit set.",
+      "effects": {
+        "expMult": 0.13,
+        "agDuration": 1.5,
+        "magnetPx": 12,
+        "starMult": 0.052
+      }
+    },
+    {
+      "id": "mcp_keynote_vs",
+      "name": "keynote-280slide-forge",
+      "setId": "ev_cockpit",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 258,
+      "costRep": 96,
+      "descZh": "冰箱彩电大沙发全维对标图表一键生成。",
+      "descEn": "Synergy module for Ev Cockpit set.",
+      "effects": {
+        "expMult": 0.16,
+        "workMult": 0.12,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.064
+      }
+    },
+    {
+      "id": "mcp_pity_curve",
+      "name": "soft-pity-74-optimizer",
+      "setId": "gacha_mint",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 178,
+      "costRep": 96,
+      "descZh": "精准调优第 74 抽情绪拐点，直播间金光连闪。",
+      "descEn": "Synergy module for Gacha Mint set.",
+      "effects": {
+        "expMult": 0.14,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.056
+      }
+    },
+    {
+      "id": "mcp_apology_mail",
+      "name": "instant-300gems-mailer",
+      "setId": "gacha_mint",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 218,
+      "costRep": 96,
+      "descZh": "3 分钟内发出诚恳滑跪公告+补偿钻，评分瞬间回暖。",
+      "descEn": "Synergy module for Gacha Mint set.",
+      "effects": {
+        "expMult": 0.12,
+        "agDuration": 1.6,
+        "magnetPx": 13,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_ue5_lod",
+      "name": "mobile-60fps-lod-baker",
+      "setId": "gacha_mint",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 258,
+      "costRep": 96,
+      "descZh": "播片如映画、手机如德芙，全球预约破千万。",
+      "descEn": "Synergy module for Gacha Mint set.",
+      "effects": {
+        "expMult": 0.15,
+        "workMult": 0.13,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "mcp_zero_alloc",
+      "name": "cpp23-zero-alloc-fix",
+      "setId": "hft_microwave",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 178,
+      "costRep": 96,
+      "descZh": "消灭全部热路径堆分配，端到端延迟再降 420ns。",
+      "descEn": "Synergy module for Hft Microwave set.",
+      "effects": {
+        "expMult": 0.12,
+        "workMult": 0.16,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_ptp_gps",
+      "name": "nic-ptp-gps-clocklock",
+      "setId": "hft_microwave",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 218,
+      "costRep": 96,
+      "descZh": "GPS 纳秒级硬件授时，跨所抢单弹无虚发。",
+      "descEn": "Synergy module for Hft Microwave set.",
+      "effects": {
+        "workMult": 0.14,
+        "critBonus": 0.136,
+        "goldChance": 0.035
+      }
+    },
+    {
+      "id": "mcp_barra_orth",
+      "name": "barra-neutral-shield",
+      "setId": "hft_microwave",
+      "tier": 5,
+      "rarity": "epic",
+      "costStars": 258,
+      "costRep": 96,
+      "descZh": "行业市值双中性过滤，实盘曲线稳如 45 度直线。",
+      "descEn": "Synergy module for Hft Microwave set.",
+      "effects": {
+        "expMult": 0.17,
+        "agDuration": 1.4,
+        "magnetPx": 11,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "mcp_modbus_batch",
+      "name": "modbus-64reg-turbo",
+      "setId": "scada_lighthouse",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 294,
+      "costRep": 192,
+      "descZh": "批量寄存器轮询让 8K 数字孪生大屏丝滑零掉帧。",
+      "descEn": "Synergy module for Scada Lighthouse set.",
+      "effects": {
+        "expMult": 0.12,
+        "workMult": 0.13,
+        "starMult": 0.048
+      }
+    },
+    {
+      "id": "mcp_strobe_aoi",
+      "name": "microsec-strobe-vision",
+      "setId": "scada_lighthouse",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 342,
+      "costRep": 192,
+      "descZh": "频闪工业视觉将产线微米级划痕检出率抬到 99.6%。",
+      "descEn": "Synergy module for Scada Lighthouse set.",
+      "effects": {
+        "expMult": 0.16,
+        "critBonus": 0.119,
+        "goldChance": 0.031,
+        "starMult": 0.064
+      }
+    },
+    {
+      "id": "mcp_fft_bearing",
+      "name": "fft-bearing-prophet",
+      "setId": "scada_lighthouse",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 390,
+      "costRep": 192,
+      "descZh": "提前 72 小时预警轴承磨损，零非计划停机。",
+      "descEn": "Synergy module for Scada Lighthouse set.",
+      "effects": {
+        "expMult": 0.14,
+        "agDuration": 1.8,
+        "magnetPx": 13,
+        "starMult": 0.056
+      }
+    },
+    {
+      "id": "mcp_five_finger",
+      "name": "controlnet-5finger-lock",
+      "setId": "mcn_factory",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 294,
+      "costRep": 192,
+      "descZh": "铁锁角色五官与五根手指，霸总再不长多余指头。",
+      "descEn": "Synergy module for Mcn Factory set.",
+      "effects": {
+        "expMult": 0.15,
+        "agDuration": 1.2,
+        "magnetPx": 9,
+        "starMult": 0.06
+      }
+    },
+    {
+      "id": "mcp_kinetic_sub",
+      "name": "kinetic-subtitle-burner",
+      "setId": "mcn_factory",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 342,
+      "costRep": 192,
+      "descZh": "高对比动态字幕+自动压低配乐，完播率直冲 94%。",
+      "descEn": "Synergy module for Mcn Factory set.",
+      "effects": {
+        "expMult": 0.14,
+        "workMult": 0.14,
+        "starMult": 0.056
+      }
+    },
+    {
+      "id": "mcp_global_dub",
+      "name": "six-lang-emotion-dubber",
+      "setId": "mcn_factory",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 390,
+      "costRep": 192,
+      "descZh": "一套爆款剧集 10 分钟生成 6 国情感配音矩阵。",
+      "descEn": "Synergy module for Mcn Factory set.",
+      "effects": {
+        "expMult": 0.17,
+        "workMult": 0.15,
+        "critBonus": 0.136,
+        "goldChance": 0.035,
+        "starMult": 0.068
+      }
+    },
+    {
+      "id": "mcp_paper2saas",
+      "name": "arxiv-to-saas-compiler",
+      "setId": "polymath_bridge",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 294,
+      "costRep": 192,
+      "descZh": "周一发完预印本，周五自动包装成月费 $49 SaaS。",
+      "descEn": "Synergy module for Polymath Bridge set.",
+      "effects": {
+        "expMult": 0.19,
+        "workMult": 0.15,
+        "starMult": 0.076
+      }
+    },
+    {
+      "id": "mcp_vc2grant",
+      "name": "deck-to-nsfc-translator",
+      "setId": "polymath_bridge",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 342,
+      "costRep": 192,
+      "descZh": "把商业计划书一键翻译成百万级重点研发申报书。",
+      "descEn": "Synergy module for Polymath Bridge set.",
+      "effects": {
+        "expMult": 0.21,
+        "critBonus": 0.153,
+        "goldChance": 0.04,
+        "starMult": 0.084
+      }
+    },
+    {
+      "id": "mcp_cross_aura",
+      "name": "polymath-resonance-core",
+      "setId": "polymath_bridge",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 390,
+      "costRep": 192,
+      "descZh": "将十二大领域积累的直觉融会贯通，单轮产出暴走！",
+      "descEn": "Synergy module for Polymath Bridge set.",
+      "effects": {
+        "expMult": 0.23,
+        "workMult": 0.17,
+        "agDuration": 1.1,
+        "magnetPx": 8,
+        "starMult": 0.092
+      }
+    },
+    {
+      "id": "mcp_orbital_gpu",
+      "name": "dyson-orbital-scheduler",
+      "setId": "dyson_singularity",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 294,
+      "costRep": 192,
+      "descZh": "直接向轨道戴森球提交单轮 Prompt，零排队延迟。",
+      "descEn": "Synergy module for Dyson Singularity set.",
+      "effects": {
+        "expMult": 0.25,
+        "workMult": 0.21,
+        "starMult": 0.1
+      }
+    },
+    {
+      "id": "mcp_self_verify",
+      "name": "quantum-zero-bug-oracle",
+      "setId": "dyson_singularity",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 342,
+      "costRep": 192,
+      "descZh": "在量子叠加态中自动剪除全部报错分支，百分百一次通过。",
+      "descEn": "Synergy module for Dyson Singularity set.",
+      "effects": {
+        "expMult": 0.27,
+        "agDuration": 1.9,
+        "magnetPx": 15,
+        "starMult": 0.108
+      }
+    },
+    {
+      "id": "mcp_reality_git",
+      "name": "universe-git-push-force",
+      "setId": "dyson_singularity",
+      "tier": 6,
+      "rarity": "legendary",
+      "costStars": 390,
+      "costRep": 192,
+      "descZh": "直接把理想实验结果 force-push 进物理现实主分支。",
+      "descEn": "Synergy module for Dyson Singularity set.",
+      "effects": {
+        "expMult": 0.325,
+        "workMult": 0.24,
+        "critBonus": 0.204,
+        "goldChance": 0.053,
+        "starMult": 0.13
+      }
+    }
+  ]
+}

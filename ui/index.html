@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIBE // IDLE — Antigravity Companion</title>
+  <style>
+/*__INLINE_CSS__*/
+  </style>
+</head>
+<body>
+  <div id="shell" class="shell">
+    <!-- Left / Primary Column: Live Starlight Clicker Companion -->
+    <div class="clicker-col">
+      <header class="topbar">
+        <div class="status-group">
+          <span id="pulse-dot" class="pulse-dot"></span>
+          <span id="status-title" class="status-title">Idle · 微光</span>
+          <button type="button" id="elem-pill" class="elem-pill" title="元素氛围 & 明暗模式 / Theme & Appearance">◎</button>
+          <span id="effort-pill" class="effort-pill">✦ ×1.0</span>
+        </div>
+        <div class="top-actions">
+          <button id="btn-lab" class="icon-btn narrow-only" title="项目工作台 / Idler Lab">
+            <span>⊞</span><span id="lbl-lab-btn">工坊</span><span id="inbox-dot" class="inbox-dot"></span>
+          </button>
+          <button id="btn-upgrades" class="icon-btn" title="星芒升级 / Upgrades">
+            <span>✦</span><span id="lbl-up-btn">升级</span><span id="afford-dot" class="afford-dot"></span>
+          </button>
+          <button id="btn-medals" class="icon-btn" title="转生勋章 / Epoch Medals">◈</button>
+          <button id="btn-lang" class="icon-btn mono" title="Switch Language / 中英切换">EN</button>
+          <button id="btn-sim" class="icon-btn dev-only" title="开发者调试抽屉 / Dev Console">🧪</button>
+          <button id="btn-sound" class="icon-btn" title="音效开关 / Sound">🔊</button>
+        </div>
+      </header>
+
+      <!-- Quick Theme & Appearance Popover (toggled by clicking topbar element badge) -->
+      <div id="theme-pop" class="theme-pop" aria-label="Theme switcher">
+        <div class="theme-pop-row" id="pop-theme-row">
+          <button type="button" class="sim-btn active" data-theme="auto" id="pop-theme-auto">🎨 自动</button>
+          <button type="button" class="sim-btn" data-theme="hydrogen">H 氢</button>
+          <button type="button" class="sim-btn" data-theme="helium">He 氦</button>
+          <button type="button" class="sim-btn" data-theme="carbon">C 碳</button>
+          <button type="button" class="sim-btn" data-theme="argon">Ar 氩</button>
+          <button type="button" class="sim-btn" data-theme="neon">Ne 氖</button>
+          <button type="button" class="sim-btn" data-theme="off" id="pop-theme-off">关</button>
+        </div>
+        <div class="theme-pop-row" id="pop-scheme-row">
+          <button type="button" class="sim-btn active" data-scheme="auto" id="pop-scheme-auto">🌗 跟随宿主</button>
+          <button type="button" class="sim-btn" data-scheme="dark" id="pop-scheme-dark">🌙 暗色</button>
+          <button type="button" class="sim-btn" data-scheme="light" id="pop-scheme-light">☀️ 浅色</button>
+        </div>
+      </div>
+
+      <!-- Collapsible Upgrades Drawer -->
+      <section id="up-drawer" class="drawer">
+        <div class="drawer-head">
+          <strong id="lbl-up-title">✦ 星芒升级工坊</strong>
+          <span id="up-balance" class="drawer-balance">✦ 0</span>
+        </div>
+        <div id="stale-notice" class="stale-notice"></div>
+        <div id="up-grid" class="up-grid"></div>
+      </section>
+
+      <!-- Collapsible Epoch Medals Drawer -->
+      <section id="medal-drawer" class="drawer">
+        <div class="drawer-head">
+          <strong id="lbl-medal-title">◈ 转生勋章殿堂</strong>
+          <span id="medal-progress" class="drawer-sub">Lv.01 / 99 → Lv.100</span>
+        </div>
+        <div class="epoch-banner">
+          <div class="epoch-banner-left">
+            <div id="epoch-banner-title" class="epoch-banner-title">Epoch 0</div>
+            <div id="epoch-banner-desc" class="epoch-banner-desc"></div>
+          </div>
+          <span id="epoch-bonus-pill" class="epoch-bonus-pill">EXP ×1.00</span>
+        </div>
+        <div id="medal-grid" class="medal-grid"></div>
+        <div id="life-stats" class="life-stats"></div>
+        <div id="vibe-telemetry-box" class="vibe-telemetry-box"></div>
+      </section>
+
+      <!-- Collapsible Test Drawer -->
+      <section id="sim-drawer" class="drawer">
+        <div class="sim-row">
+          <button class="sim-btn active" data-sim="real" id="sim-real">真实监听</button>
+          <button class="sim-btn" data-sim="low">Low</button>
+          <button class="sim-btn" data-sim="high">High</button>
+          <button class="sim-btn" data-sim="xhigh">XHigh</button>
+        </div>
+        <div class="sim-row">
+          <button class="sim-btn" id="btn-drop-one">+ ✦</button>
+          <button class="sim-btn" id="btn-drop-bug">+ 🐞</button>
+          <button class="sim-btn" id="btn-drop-oc">+ ☕</button>
+          <button class="sim-btn" id="btn-drop-hv">+ 🎁</button>
+          <button class="sim-btn violet" id="btn-trigger-ag">↑ AG</button>
+        </div>
+        <div class="sim-row">
+          <button class="sim-btn cyan" id="btn-sim-read">+ 📚 read</button>
+          <button class="sim-btn violet" id="btn-sim-edit">+ 💻 edit</button>
+          <button class="sim-btn emerald" id="btn-sim-run">+ 🧪 run</button>
+          <button class="sim-btn" id="btn-sim-inbox">+ 📬 Mail</button>
+          <button class="sim-btn" id="btn-reset">重置</button>
+        </div>
+        <div class="sim-row">
+          <button class="sim-btn cyan" id="btn-jump-stage">⏭ 下一解锁阶段</button>
+          <button class="sim-btn violet" id="btn-preview-all">🔓 预览全部</button>
+          <span id="preset-pill" class="effort-pill">⏱ marathon</span>
+          <button class="sim-btn" id="btn-hide-dev">🔒 隐藏</button>
+        </div>
+        <div class="sim-row" id="theme-row">
+          <button class="sim-btn active" data-theme="auto" id="theme-auto">🎨 自动</button>
+          <button class="sim-btn" data-theme="off" id="theme-off">关</button>
+          <button class="sim-btn" data-theme="hydrogen">H 氢</button>
+          <button class="sim-btn" data-theme="helium">He 氦</button>
+          <button class="sim-btn" data-theme="carbon">C 碳</button>
+          <button class="sim-btn" data-theme="argon">Ar 氩</button>
+          <button class="sim-btn" data-theme="neon">Ne 氖</button>
+        </div>
+        <div class="sim-row" id="scheme-row">
+          <button class="sim-btn active" data-scheme="auto" id="scheme-auto">🌗 自动</button>
+          <button class="sim-btn" data-scheme="dark" id="scheme-dark">🌙 暗色</button>
+          <button class="sim-btn" data-scheme="light" id="scheme-light">☀️ 浅色</button>
+        </div>
+      </section>
+
+      <!-- Main Starlight Sky Canvas -->
+      <main id="sky" class="sky">
+        <div id="sky-theme-art" class="sky-theme-art" aria-hidden="true"></div>
+        <div id="bg-stars" class="bg-stars"></div>
+        <div id="magnet-ring" class="magnet-ring"></div>
+        <div id="collector-bot" class="collector-bot"></div>
+
+        <div class="buff-strip">
+          <div class="buff-left">
+            <span id="ag-pill" class="buff-pill ag">↑ ANTIGRAVITY</span>
+            <span id="ag-cd-pill" class="buff-pill ag-cd">⏳ AG 20s</span>
+            <span id="oc-pill" class="buff-pill oc">☕ 2×</span>
+            <span id="set-pill" class="buff-pill set">🔌 SET</span>
+          </div>
+          <div id="combo-badge" class="combo-badge">COMBO ×2</div>
+        </div>
+
+        <div id="center-toast" class="center-toast">✦ LEVEL UP!</div>
+
+        <div id="ascend-overlay" class="ascend-overlay">
+          <div id="ascend-icon"></div>
+          <div id="ascend-title" class="ascend-title">✦ EPOCH I</div>
+          <div id="ascend-sub" class="ascend-sub"></div>
+          <div id="ascend-bonus" class="ascend-bonus">EXP ×1.30 · ✦ ×1.15</div>
+        </div>
+
+        <div id="sky-hint" class="sky-hint">
+          <div class="sky-hint-icon">✦</div>
+          <div id="sky-hint-text" class="sky-hint-text"></div>
+        </div>
+
+        <!-- Non-Blocking Progressive Unlock Whisper Card -->
+        <div id="unlock-card" class="unlock-card">
+          <div class="unlock-card-top">
+            <span id="unlock-card-badge" class="unlock-card-badge">✨ 新模块解锁</span>
+            <button type="button" id="btn-unlock-dismiss" class="unlock-close" title="稍后 / Later">✕</button>
+          </div>
+          <div id="unlock-card-title" class="unlock-card-title"></div>
+          <div id="unlock-card-tip" class="unlock-card-tip"></div>
+          <div class="unlock-card-actions">
+            <button type="button" id="btn-unlock-cta" class="unlock-cta-btn">立即查看 →</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Bottom Minimal EXP + Active Project Strip Dock -->
+      <footer class="exp-dock-wrap">
+        <div id="exp-dock" class="exp-dock">
+          <div class="exp-top-row">
+            <div class="rank-wrap">
+              <button type="button" id="medal-pill" class="medal-pill" title="Epoch Medal"></button>
+              <span id="lv-badge" class="lv-badge">Lv.01</span>
+              <span id="rank-name" class="rank-name">Prompt 见习生</span>
+            </div>
+            <span id="exp-nums" class="exp-nums">0 / 65 EXP</span>
+          </div>
+          <div id="exp-track" class="exp-track">
+            <div id="exp-fill" class="exp-fill"></div>
+          </div>
+          <div class="exp-footer-row">
+            <span id="telemetry-line" class="telemetry-line"></span>
+            <span id="star-counter" class="star-counter">✦ 0</span>
+          </div>
+          <!-- Ultra-slim Active Project + Inbox Strip (click to toggle Idler Lab on narrow pane!) -->
+          <button type="button" id="mini-proj-strip" class="mini-proj-strip">
+            <span id="mini-proj-name" class="mini-proj-name">🎓 Workshop</span>
+            <div class="mini-proj-right">
+              <span id="mini-proj-synergy" class="mini-proj-synergy"></span>
+              <span id="mini-proj-pct" class="mini-proj-pct">0%</span>
+              <span id="mini-inbox-badge" class="mini-inbox-badge">📬 0</span>
+            </div>
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Right / Dual-Surface Column: Idler Workspace (always visible >=720px, slide-over panel in narrow aux_pane) -->
+    <aside id="workspace-col" class="workspace-col">
+      <div class="ws-head">
+        <div class="ws-title-group">
+          <strong id="ws-title">⊞ VIBE // LAB</strong>
+          <span id="ws-subtitle" class="ws-subtitle">Agent 工具联动 · 学术/工业双轨产线</span>
+        </div>
+        <button type="button" id="btn-ws-close" class="icon-btn narrow-only" title="返回天幕 / Back to Sky">✕</button>
+      </div>
+
+      <!-- Workspace Sub-Tab Navigation (Lab / Vibe Cards / MCP Sets) -->
+      <nav id="ws-nav" class="ws-nav">
+        <button type="button" class="ws-nav-btn active" data-wstab="lab">
+          <span id="lbl-tab-lab">🚀 产线</span>
+          <span id="tab-lab-badge" class="ws-nav-badge rose">0</span>
+        </button>
+        <button type="button" class="ws-nav-btn" data-wstab="rules">
+          <span id="lbl-tab-rules">🎴 算力词条</span>
+          <span id="tab-rules-badge" class="ws-nav-badge">2/120</span>
+        </button>
+        <button type="button" class="ws-nav-btn" data-wstab="mcps">
+          <span id="lbl-tab-mcps">🔌 MCP 套装</span>
+          <span id="tab-mcps-badge" class="ws-nav-badge">0/72</span>
+        </button>
+      </nav>
+
+      <!-- Tab 1: Idler Lab (Track, Active Project, Tool Synergy Feed, Inbox, Pipeline) -->
+      <div id="ws-pane-lab" class="ws-pane active">
+        <!-- Track Switcher (Academia vs Industry) -->
+        <div id="track-tabs" class="track-tabs"></div>
+
+        <!-- Track Metrics Bar -->
+        <div id="track-kpis" class="track-kpis"></div>
+
+        <!-- Active Project Card + 3 Real-Agent-Tool-Linked Domain Bars -->
+        <section class="ws-card">
+          <div class="ws-card-head">
+            <div>
+              <div id="proj-title" class="proj-title"></div>
+              <div id="proj-flavor" class="proj-flavor"></div>
+            </div>
+            <span id="proj-overall" class="proj-overall">0%</span>
+          </div>
+          <div id="domain-bars" class="domain-bars"></div>
+          <div id="proj-rewards" class="proj-rewards"></div>
+        </section>
+
+        <!-- Live Real-Agent Tool -> Domain Synergy Feed -->
+        <section class="ws-card compact">
+          <div class="ws-section-label" id="lbl-synergy-feed">⚡ Agent 工具实时联动</div>
+          <div id="synergy-feed" class="synergy-feed"></div>
+        </section>
+
+        <!-- Decision Inbox -->
+        <section id="ws-inbox-card" class="ws-card">
+          <div class="ws-card-head">
+            <div class="ws-section-label" id="lbl-inbox-head">📬 收件箱</div>
+            <span id="inbox-count-pill" class="inbox-count-pill">0</span>
+          </div>
+          <div id="inbox-list" class="inbox-list"></div>
+        </section>
+
+        <!-- Pluggable Project Pipeline Selector -->
+        <section id="ws-pipeline-card" class="ws-card">
+          <div class="ws-section-label" id="lbl-pipeline-head">📋 赛道里程碑路线</div>
+          <div id="pipeline-grid" class="pipeline-grid"></div>
+        </section>
+
+        <!-- SVG Delivery Artifact Showcase Gallery (hidden until >=1 artifact unlocked) -->
+        <section id="ws-artifacts-card" class="ws-card prog-hidden">
+          <div class="ws-card-head">
+            <div class="ws-section-label" id="lbl-art-head">🖼 成果交付画廊</div>
+            <span id="art-count-pill" class="slot-pill">0 / 16</span>
+          </div>
+          <div id="art-preview" class="art-preview"></div>
+          <div id="art-grid" class="art-grid"></div>
+        </section>
+      </div>
+
+      <!-- Tab 2: 120 In-Game Vibe Cards + 3-Slot Active Deck + Forge -->
+      <div id="ws-pane-rules" class="ws-pane">
+        <section class="ws-card">
+          <div class="ws-card-head">
+            <div class="ws-section-label" id="lbl-agents-preview">🎴 已装备词条槽（仅游戏内加成）</div>
+            <span id="rules-slot-pill" class="slot-pill">1 / 3</span>
+          </div>
+          <div id="agents-code-preview" class="rule-active-slots"></div>
+          <div id="loadout-bonus-strip" class="bonus-chip-row"></div>
+        </section>
+
+        <section class="ws-card compact">
+          <div class="ws-card-head">
+            <div class="ws-section-label" id="lbl-forge-head">🎴 词条卡锻造台（零重复）</div>
+            <span id="forge-wallet" class="forge-wallet">✦ 0</span>
+          </div>
+          <div id="forge-actions" class="forge-actions"></div>
+          <div id="forge-result" class="forge-result"></div>
+        </section>
+
+        <div id="rules-filter-bar" class="filter-bar"></div>
+        <div id="rules-grid" class="rules-grid"></div>
+      </div>
+
+      <!-- Tab 3: Virtual MCP 24 Synergy Sets (72 Plugins) -->
+      <div id="ws-pane-mcps" class="ws-pane">
+        <section class="ws-card">
+          <div class="ws-card-head">
+            <div class="ws-section-label" id="lbl-mcp-slots">🔌 虚拟 MCP 槽位 & 套装羁绊</div>
+            <span id="mcp-slot-pill" class="slot-pill">0 / 3</span>
+          </div>
+          <div id="mcp-active-slots" class="mcp-active-slots"></div>
+          <div id="mcp-active-sets" class="active-set-row"></div>
+          <div id="mcp-wallet-bar" class="mcp-wallet-bar"></div>
+        </section>
+
+        <div id="mcp-filter-bar" class="filter-bar"></div>
+        <div id="mcp-sets-list" class="mcp-sets-list"></div>
+        <div id="mcp-tier-teaser" class="mcp-tier-teaser"></div>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+/*__INJECTED_CONTENT__*/
+  </script>
+  <script>
+/*__INLINE_JS__*/
+  </script>
+</body>
+</html>

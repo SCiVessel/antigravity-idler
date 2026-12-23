@@ -1,0 +1,15 @@
+{
+  "name": "vibe-idle",
+  "displayName": "VIBE // IDLE",
+  "version": "0.1.0",
+  "description": "I got rather bored waiting for my agent to finish, so I had it build a small idle game for the side pane. Click the drifting stars while it works — keep going and a few unexpected things might turn up.",
+  "author": "SCiVessel",
+  "homepage": "https://github.com/SCiVessel/antigravity-idler",
+  "repository": "https://github.com/SCiVessel/antigravity-idler",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the VIBE // IDLE side pane",
+    "Show my VIBE // IDLE progress",
+    "打开 VIBE // IDLE 星芒伴生面板"
+  ]
+}

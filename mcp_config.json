@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "vibe-idle": {
+      "command": "python3",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/server/mcp_server.py",
+        "--data_dir=${PLUGIN_DATA}"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,822 @@
+{
+  "events": [
+    {
+      "id": "acad_rev2_baselines",
+      "track": "academia",
+      "fromZh": "OpenReview · 评审 #2",
+      "fromEn": "OpenReview · Review #2",
+      "subjectZh": "评审反馈：补充基线对比与图表清晰度",
+      "subjectEn": "Review: Additional Baselines & Figure Readability",
+      "bodyZh": "评审人要求补充三组近两年的基线对比，并指出图 3 的图例字号偏小。",
+      "bodyEn": "Reviewer requests three recent baseline comparisons and notes the legend in Figure 3 is undersized.",
+      "choices": [
+        {
+          "labelZh": "补跑完整消融并重绘矢量图",
+          "labelEn": "Run full ablations & redraw vector figures",
+          "effect": {
+            "stars": 28,
+            "exp": 180,
+            "rep": 35,
+            "projectBoostPct": 0.14
+          },
+          "replyZh": "补充材料已提交，评审评分上调 (+28✦, +35 引用)",
+          "replyEn": "Supplementary results submitted; score revised upward (+28✦, +35 Cites)"
+        },
+        {
+          "labelZh": "在 Rebuttal 中逐条回应设定差异",
+          "labelEn": "Address experimental scope differences in rebuttal",
+          "effect": {
+            "stars": 16,
+            "exp": 260,
+            "overclockSec": 25
+          },
+          "replyZh": "讨论阶段达成一致，进入高效推进状态 (25s 2× 过载)",
+          "replyEn": "Consensus reached during discussion phase (25s 2× Overclock)"
+        }
+      ]
+    },
+    {
+      "id": "acad_conf_wifi",
+      "track": "academia",
+      "fromZh": "会议议程 · 现场展示",
+      "fromEn": "Conference · Demo Session",
+      "subjectZh": "展区网络延迟过高",
+      "subjectEn": "Venue Wi-Fi Latency Degraded",
+      "bodyZh": "距离口头报告还有两分钟，远程推理节点的响应延迟超过 8 秒。",
+      "bodyEn": "Two minutes before your slot; remote inference endpoint latency has crossed 8 seconds.",
+      "choices": [
+        {
+          "labelZh": "切换至本地预录演示并重点讲解方法",
+          "labelEn": "Switch to local recording and focus on methodology",
+          "effect": {
+            "stars": 26,
+            "projectBoostPct": 0.22,
+            "exp": 180
+          },
+          "replyZh": "演示过程稳定流畅，问答环节反馈积极 (+22% 进度, +26✦)",
+          "replyEn": "Presentation ran smoothly; Q&A went well (+22%, +26✦)"
+        },
+        {
+          "labelZh": "改用本机量化权重离线演示",
+          "labelEn": "Run quantized local checkpoint offline",
+          "effect": {
+            "stars": 38,
+            "exp": 230,
+            "rep": 30
+          },
+          "replyZh": "离线推理现场通过，引发不少技术交流 (+30 引用, +38✦)",
+          "replyEn": "Offline local run held up cleanly; strong technical interest (+30 Cites, +38✦)"
+        }
+      ]
+    },
+    {
+      "id": "acad_seed3407",
+      "track": "academia",
+      "fromZh": "计算集群 · 实验监控",
+      "fromEn": "Compute Cluster · Run Monitor",
+      "subjectZh": "随机种子方差异常",
+      "subjectEn": "Elevated Variance Across Random Seeds",
+      "bodyZh": "五组平行实验中有一组指标显著高于均值 4.2 个点，其余四组收敛偏慢。",
+      "bodyEn": "One of five parallel runs sits 4.2 points above the mean while the other four converge slowly.",
+      "choices": [
+        {
+          "labelZh": "排查数据预处理与归一化流程",
+          "labelEn": "Audit preprocessing and normalization pipeline",
+          "effect": {
+            "exp": 320,
+            "stars": 26,
+            "rep": 50
+          },
+          "replyZh": "定位并修复了归一化配置偏差，均值整体提升 (+50 引用, +26✦)",
+          "replyEn": "Fixed a normalization mismatch; all seeds now converge cleanly (+50 Cites, +26✦)"
+        },
+        {
+          "labelZh": "固定当前超参先出阶段性消融表",
+          "labelEn": "Lock current hyperparameters for preliminary tables",
+          "effect": {
+            "stars": 44,
+            "projectBoostPct": 0.18
+          },
+          "replyZh": "阶段性结果已整理入稿 (+18% 进度, +44✦)",
+          "replyEn": "Preliminary tables compiled into draft (+18%, +44✦)"
+        }
+      ]
+    },
+    {
+      "id": "acad_gpu_queue",
+      "track": "academia",
+      "fromZh": "集群调度 · Slurm",
+      "fromEn": "Cluster Scheduler · Slurm",
+      "subjectZh": "检测到闲置显存节点",
+      "subjectEn": "Idle Allocation Detected on Node 04",
+      "bodyZh": "4 张 GPU 已申请超过 12 小时但算力利用率为 0%，对应会话似乎停在交互调试状态。",
+      "bodyEn": "Four GPUs have been allocated for 12 hours at 0% compute utilization; session appears paused in debugger.",
+      "choices": [
+        {
+          "labelZh": "联系占用者释放并接管空闲队列",
+          "labelEn": "Coordinate release and claim freed slots",
+          "effect": {
+            "projectBoostPct": 0.25,
+            "exp": 220,
+            "stars": 18
+          },
+          "replyZh": "队列资源已释放，实验吞吐提升 (+25% 进度, +18✦)",
+          "replyEn": "Queue slots freed; experiment throughput increased (+25%, +18✦)"
+        },
+        {
+          "labelZh": "补充空闲超时自动提醒脚本",
+          "labelEn": "Add idle-timeout notification hook",
+          "effect": {
+            "stars": 38,
+            "exp": 240,
+            "overclockSec": 20
+          },
+          "replyZh": "集群利用率趋于平稳 (20s 2× 过载, +38✦)",
+          "replyEn": "Cluster scheduling stabilized (20s 2× Overclock, +38✦)"
+        }
+      ]
+    },
+    {
+      "id": "acad_arxiv_scoop",
+      "track": "academia",
+      "fromZh": "arXiv · 每日订阅",
+      "fromEn": "arXiv · Daily Digest",
+      "subjectZh": "同期出现高度相关的预印本",
+      "subjectEn": "Concurrent Preprint on Overlapping Topic",
+      "bodyZh": "一篇刚发布的预印本提出了相近问题，但依赖大规模集群训练；你的方案可在单卡复现。",
+      "bodyEn": "A new preprint tackles a similar formulation with large-scale pretraining; your approach reproduces on a single GPU.",
+      "choices": [
+        {
+          "labelZh": "尽快整理单卡复现版本并公开预印本",
+          "labelEn": "Publish single-GPU preprint promptly",
+          "effect": {
+            "rep": 90,
+            "stars": 34,
+            "exp": 260
+          },
+          "replyZh": "轻量化复现路线受到社区关注 (+90 引用, +34✦)",
+          "replyEn": "Accessible reproduction path gained community traction (+90 Cites, +34✦)"
+        },
+        {
+          "labelZh": "在相关工作章节补充算力与效率对比",
+          "labelEn": "Add compute-efficiency comparison in Related Work",
+          "effect": {
+            "projectBoostPct": 0.2,
+            "stars": 28,
+            "exp": 210
+          },
+          "replyZh": "差异化定位更加清晰 (+20% 进度, +28✦)",
+          "replyEn": "Positioning and efficiency tradeoff clarified (+20%, +28✦)"
+        }
+      ]
+    },
+    {
+      "id": "acad_latex_hell",
+      "track": "academia",
+      "fromZh": "LaTeX · 编译日志",
+      "fromEn": "LaTeX · Build Output",
+      "subjectZh": "正文超出页数限制半页",
+      "subjectEn": "Manuscript Exceeds Page Limit by Half a Page",
+      "bodyZh": "微调一处图表后，参考文献前多出 14 行排版溢出，同时出现数条浮动体警告。",
+      "bodyEn": "After updating a figure, 14 lines spilled onto the extra page alongside float placement warnings.",
+      "choices": [
+        {
+          "labelZh": "精简冗余表述并优化图表留白",
+          "labelEn": "Tighten prose and refine figure margins",
+          "effect": {
+            "projectBoostPct": 0.24,
+            "stars": 20
+          },
+          "replyZh": "版面严格控制在页数上限内 (+24% 进度, +20✦)",
+          "replyEn": "Layout cleanly fits within the page limit (+24%, +20✦)"
+        },
+        {
+          "labelZh": "统一重构所有表格宏与浮动体定位",
+          "labelEn": "Refactor table macros and float placement",
+          "effect": {
+            "exp": 280,
+            "stars": 30
+          },
+          "replyZh": "文档零警告编译通过 (+30✦, +280 EXP)",
+          "replyEn": "Document compiled cleanly with zero warnings (+30✦, +280 EXP)"
+        }
+      ]
+    },
+    {
+      "id": "ind_vc_blockchain",
+      "track": "industry",
+      "fromZh": "投资人沟通 · 融资跟进",
+      "fromEn": "Investor Relations · Follow-up",
+      "subjectZh": "定位表述与路演材料反馈",
+      "subjectEn": "Positioning Feedback on Pitch Deck",
+      "bodyZh": "对方认可留存指标，但建议在对外宣传页强化更宏观的平台叙事以配合当前融资窗口。",
+      "bodyEn": "Retention metrics checked out; they suggest emphasizing a broader platform narrative for the current round.",
+      "choices": [
+        {
+          "labelZh": "更新对外路演页，产品保持克制简洁",
+          "labelEn": "Update pitch narrative while keeping product focused",
+          "effect": {
+            "stars": 36,
+            "rep": 15,
+            "exp": 200
+          },
+          "replyZh": "条款清单顺利推进，产品体验未受影响 (+36✦, +15M 估值)",
+          "replyEn": "Term sheet progressed without bloating the product (+36✦, +$15M)"
+        },
+        {
+          "labelZh": "用实测延迟与成本基准作为核心论据",
+          "labelEn": "Anchor discussion on measured latency and unit economics",
+          "effect": {
+            "projectBoostPct": 0.22,
+            "exp": 290,
+            "stars": 24
+          },
+          "replyZh": "技术尽调一次通过 (+22% 进度, +24✦)",
+          "replyEn": "Technical due diligence passed cleanly (+22%, +24✦)"
+        }
+      ]
+    },
+    {
+      "id": "ind_friday_deploy",
+      "track": "industry",
+      "fromZh": "CI / CD · 发布监控",
+      "fromEn": "CI / CD · Release Monitor",
+      "subjectZh": "灰度环境错误率抬头",
+      "subjectEn": "Canary Error Rate Elevated",
+      "bodyZh": "临近周末的一次提交触发了集成测试失败，目前仅 1% 灰度流量受影响。",
+      "bodyEn": "A late-afternoon commit tripped integration checks; impact is isolated to 1% canary traffic.",
+      "choices": [
+        {
+          "labelZh": "立即回滚并启用主分支合并保护",
+          "labelEn": "Roll back immediately and enforce branch protection",
+          "effect": {
+            "stars": 30,
+            "exp": 240,
+            "overclockSec": 22
+          },
+          "replyZh": "灰度流量恢复正常，发布门禁生效 (22s 2× 过载, +30✦)",
+          "replyEn": "Canary traffic normalized and branch rules enforced (22s 2× Overclock, +30✦)"
+        },
+        {
+          "labelZh": "定位根因并发布最小热修复",
+          "labelEn": "Isolate root cause and ship minimal hotfix",
+          "effect": {
+            "projectBoostPct": 0.24,
+            "stars": 26,
+            "rep": 10
+          },
+          "replyZh": "修复已验证上线，顺带降低了接口延迟 (+24% 进度, +10M 估值)",
+          "replyEn": "Hotfix verified in production with lower p95 latency (+24%, +$10M)"
+        }
+      ]
+    },
+    {
+      "id": "ind_scope_creep",
+      "track": "industry",
+      "fromZh": "产品评审 · 排期变更",
+      "fromEn": "Product Review · Scope Update",
+      "subjectZh": "下周版本新增三项跨模块需求",
+      "subjectEn": "Three Cross-Cutting Features Requested for Next Release",
+      "bodyZh": "评审会上希望在本次迭代同步加入多人协作、离线同步与权限细分。",
+      "bodyEn": "Review proposed bundling real-time collaboration, offline sync, and granular roles into this sprint.",
+      "choices": [
+        {
+          "labelZh": "锁定当前核心范围，其余排入下个里程碑",
+          "labelEn": "Hold current scope; schedule extras for next milestone",
+          "effect": {
+            "projectBoostPct": 0.25,
+            "stars": 24,
+            "exp": 190
+          },
+          "replyZh": "核心版本按期交付，质量稳定 (+25% 进度, +24✦)",
+          "replyEn": "Core release shipped on schedule (+25%, +24✦)"
+        },
+        {
+          "labelZh": "拆分独立子任务并行推进原型",
+          "labelEn": "Split into isolated parallel subtasks",
+          "effect": {
+            "stars": 46,
+            "exp": 320,
+            "rep": 18
+          },
+          "replyZh": "并行交付超出预期，关键试用客户签约 (+46✦, +18M 估值)",
+          "replyEn": "Parallel delivery paid off; key pilot signed early (+46✦, +$18M)"
+        }
+      ]
+    },
+    {
+      "id": "ind_hn_hug",
+      "track": "industry",
+      "fromZh": "边缘网络 · 流量通知",
+      "fromEn": "Edge Network · Traffic Notice",
+      "subjectZh": "外部社区引流导致请求量激增",
+      "subjectEn": "External Link Drove a 40× Traffic Spike",
+      "bodyZh": "项目发布帖进入首页讨论区，瞬时并发上升 40 倍，评论区聚焦在轻量架构设计。",
+      "bodyEn": "Your launch post reached the front page; traffic climbed 40× with discussion centered on architecture.",
+      "choices": [
+        {
+          "labelZh": "调高边缘缓存并在讨论区回复技术细节",
+          "labelEn": "Raise edge cache TTL and answer technical questions",
+          "effect": {
+            "rep": 28,
+            "stars": 38,
+            "exp": 260
+          },
+          "replyZh": "服务保持平稳，自然注册量显著增长 (+28M 估值, +38✦)",
+          "replyEn": "Origin stayed steady; organic signups climbed (+$28M, +38✦)"
+        },
+        {
+          "labelZh": "同步开放早期支持者订阅方案",
+          "labelEn": "Open early-supporter tier during peak traffic",
+          "effect": {
+            "stars": 55,
+            "exp": 200
+          },
+          "replyZh": "首批付费订阅覆盖了季度算力开销 (+55✦, +200 EXP)",
+          "replyEn": "Initial subscriptions covered quarterly infra costs (+55✦, +200 EXP)"
+        }
+      ]
+    },
+    {
+      "id": "ind_enterprise_sso",
+      "track": "industry",
+      "fromZh": "企业客户 · 安全评审",
+      "fromEn": "Enterprise · Security Review",
+      "subjectZh": "年框签约前的安全合规清单",
+      "subjectEn": "Pre-Contract Security Questionnaire",
+      "bodyZh": "客户法务发来 420 项标准合规核对表，覆盖本地数据隔离、依赖审计与权限边界。",
+      "bodyEn": "Customer legal sent a 420-item checklist covering local isolation, dependency audits, and access boundaries.",
+      "choices": [
+        {
+          "labelZh": "基于现有文档自动整理并附代码证据",
+          "labelEn": "Compile answers with repository evidence links",
+          "effect": {
+            "projectBoostPct": 0.22,
+            "rep": 22,
+            "stars": 32
+          },
+          "replyZh": "安全评审顺利通过，年度协议落定 (+22% 进度, +22M 估值)",
+          "replyEn": "Security review cleared; annual agreement signed (+22%, +$22M)"
+        },
+        {
+          "labelZh": "沉淀为可复用的标准化合规文档库",
+          "labelEn": "Turn responses into a reusable trust-center pack",
+          "effect": {
+            "exp": 340,
+            "stars": 42
+          },
+          "replyZh": "后续企业尽调周期大幅缩短 (+42✦, +340 EXP)",
+          "replyEn": "Cut future enterprise review turnaround sharply (+42✦, +340 EXP)"
+        }
+      ]
+    },
+    {
+      "id": "any_focus_window",
+      "track": "any",
+      "fromZh": "工作流遥测 · 节律记录",
+      "fromEn": "Workflow Telemetry · Focus Window",
+      "subjectZh": "连续高效协作窗口",
+      "subjectEn": "Sustained Focus Window Recorded",
+      "bodyZh": "当前多轮任务切换流畅，可将本轮积累的算力余量用于加速星芒收集或直接推进项目。",
+      "bodyEn": "Smooth multi-turn rhythm logged. Allocate this cycle's surplus toward Starlight collection or active project progress.",
+      "choices": [
+        {
+          "labelZh": "启动 25 秒 2× 星芒过载",
+          "labelEn": "Engage 25s 2× Starlight Overclock",
+          "effect": {
+            "overclockSec": 25,
+            "stars": 20,
+            "exp": 150
+          },
+          "replyZh": "已开启 25 秒双倍星芒收集 (2× 过载)",
+          "replyEn": "25s 2× Starlight Overclock active"
+        },
+        {
+          "labelZh": "直接注入当前项目 (+28% 进度)",
+          "labelEn": "Route directly into active project (+28%)",
+          "effect": {
+            "projectBoostPct": 0.28,
+            "stars": 15,
+            "exp": 180
+          },
+          "replyZh": "算力余量已汇入当前产线 (+28% 进度)",
+          "replyEn": "Surplus routed to active project (+28%)"
+        }
+      ]
+    },
+    {
+      "id": "acad_rebuttal_clock",
+      "track": "academia",
+      "fromZh": "OpenReview · 讨论截止提醒",
+      "fromEn": "OpenReview · Rebuttal Window",
+      "subjectZh": "Rebuttal 讨论窗口剩余 6 小时",
+      "subjectEn": "6 Hours Remaining in Rebuttal Window",
+      "bodyZh": "两位评审给出了边界分数，其中一位重点关注推理延迟与显存开销的定量对比。",
+      "bodyEn": "Two reviewers gave borderline scores; one asked for latency and VRAM profiling tables.",
+      "choices": [
+        {
+          "labelZh": "补测完整延迟表并附 Markdown 对照",
+          "labelEn": "Profile latency table and post clean comparison",
+          "effect": {
+            "stars": 26,
+            "exp": 200,
+            "rep": 32,
+            "projectBoostPct": 0.16
+          },
+          "replyZh": "定量数据回应清晰，边界评审上调至 Weak Accept (+26✦, +32 引用)",
+          "replyEn": "Quantitative table resolved the concern; score raised (+26✦, +32 Cites)"
+        },
+        {
+          "labelZh": "先合并核心结论再补附录细节",
+          "labelEn": "Post concise summary first, follow up with appendix",
+          "effect": {
+            "stars": 18,
+            "exp": 240,
+            "overclockSec": 22
+          },
+          "replyZh": "首轮回复及时到位，节奏保持平稳 (22s 2× 过载)",
+          "replyEn": "Prompt initial response kept discussion moving (22s 2× Overclock)"
+        }
+      ]
+    },
+    {
+      "id": "acad_cudnn_drift",
+      "track": "academia",
+      "fromZh": "实验复现 · 校验日志",
+      "fromEn": "Reproducibility · Eval Log",
+      "subjectZh": "跨卡复现出现 0.3% 指标漂移",
+      "subjectEn": "0.3% Metric Drift Across GPU Models",
+      "bodyZh": "从 A100 切到 H100 复现验证集时，TF32 矩阵乘精度差异导致主指标浮动 0.3%。",
+      "bodyEn": "Switching validation from A100 to H100 introduced a 0.3% TF32 precision variance.",
+      "choices": [
+        {
+          "labelZh": "开启确定性算子并补注硬件规格说明",
+          "labelEn": "Enable deterministic ops and document hardware specs",
+          "effect": {
+            "stars": 24,
+            "exp": 190,
+            "rep": 28,
+            "projectBoostPct": 0.14
+          },
+          "replyZh": "复现文档完整规范，指标区间完全可控 (+24✦, +28 引用)",
+          "replyEn": "Deterministic config and hardware table logged cleanly (+24✦, +28 Cites)"
+        },
+        {
+          "labelZh": "跑三组 FP32 对照验证结论不变性",
+          "labelEn": "Run 3 FP32 checks to verify relative ranking holds",
+          "effect": {
+            "stars": 20,
+            "exp": 250,
+            "projectBoostPct": 0.18
+          },
+          "replyZh": "相对排序 100% 稳定，结论不受浮点格式影响 (+18% 进度)",
+          "replyEn": "Relative ranking verified invariant across precision modes (+18%)"
+        }
+      ]
+    },
+    {
+      "id": "acad_artifact_badge",
+      "track": "academia",
+      "fromZh": "Artifact Evaluation · 委员会",
+      "fromEn": "Artifact Evaluation · Committee",
+      "subjectZh": "开源复现徽章（AE Badge）审核启动",
+      "subjectEn": "Artifact Evaluation Badge Review Started",
+      "bodyZh": "评审容器正在拉取你的 Dockerfile，发现一个数据下载脚本缺少超时重试。",
+      "bodyEn": "The AE container is pulling your Dockerfile and flagged a download script without retry.",
+      "choices": [
+        {
+          "labelZh": "补上校验和、断点续传与一键脚本",
+          "labelEn": "Add checksums, retries, and one-command repro script",
+          "effect": {
+            "stars": 30,
+            "exp": 220,
+            "rep": 38
+          },
+          "replyZh": "全部评测脚本一次跑通，获颁 Reusable 徽章 (+30✦, +38 引用)",
+          "replyEn": "Container passed cleanly; awarded Reusable Artifact badge (+30✦, +38 Cites)"
+        },
+        {
+          "labelZh": "提供精简校验数据集加速验证流程",
+          "labelEn": "Bundle lightweight validation subset for fast checks",
+          "effect": {
+            "stars": 18,
+            "exp": 180,
+            "projectBoostPct": 0.2
+          },
+          "replyZh": "验证耗时从 2 小时压到 8 分钟，顺利过审 (+20% 进度)",
+          "replyEn": "Verification trimmed from 2h to 8m and approved (+20%)"
+        }
+      ]
+    },
+    {
+      "id": "acad_slurm_preempt",
+      "track": "academia",
+      "fromZh": "Slurm · 调度通知",
+      "fromEn": "Slurm · Scheduler Notice",
+      "subjectZh": "高优任务即将抢占当前可中断分区",
+      "subjectEn": "Preemptible Partition Requeue Scheduled",
+      "bodyZh": "当前训练作业将在 15 分钟后收到 SIGTERM，需要确保最新 checkpoint 落盘无损。",
+      "bodyEn": "Your training job receives SIGTERM in 15 minutes; ensure checkpointing flushes cleanly.",
+      "choices": [
+        {
+          "labelZh": "接入信号捕获钩子，实现优雅保存与自动续训",
+          "labelEn": "Wire SIGTERM handler for graceful save & auto-resume",
+          "effect": {
+            "stars": 22,
+            "exp": 210,
+            "projectBoostPct": 0.16,
+            "overclockSec": 18
+          },
+          "replyZh": "零步数丢失无缝续训，集群利用率进一步提高 (+16% 进度, 18s 过载)",
+          "replyEn": "Zero steps lost across requeue; seamless resume active (+16%, 18s Boost)"
+        },
+        {
+          "labelZh": "立即保存当前权重并切到验证集评测",
+          "labelEn": "Flush weights now and run intermediate eval",
+          "effect": {
+            "stars": 26,
+            "exp": 170,
+            "rep": 20
+          },
+          "replyZh": "提前拿到了中期最优权重，评估曲线很健康 (+26✦, +20 引用)",
+          "replyEn": "Captured strong mid-run checkpoint with clean eval (+26✦, +20 Cites)"
+        }
+      ]
+    },
+    {
+      "id": "acad_bibtex_lint",
+      "track": "academia",
+      "fromZh": "Camera-Ready · 格式检查",
+      "fromEn": "Camera-Ready · Format Check",
+      "subjectZh": "终稿上传前发现 11 条参考文献格式不一致",
+      "subjectEn": "11 Inconsistent BibTeX Entries Flagged",
+      "bodyZh": "部分引用仍指向早期 arXiv 版本而非已发表会议版本，且作者大小写不统一。",
+      "bodyEn": "Several citations point to arXiv preprints instead of published proceedings with mixed casing.",
+      "choices": [
+        {
+          "labelZh": "用脚本批量对齐 DBLP 标准书目条目",
+          "labelEn": "Normalize all entries against DBLP programmatically",
+          "effect": {
+            "stars": 20,
+            "exp": 190,
+            "rep": 24,
+            "projectBoostPct": 0.15
+          },
+          "replyZh": "参考文献整洁规范，格式校验一次绿灯 (+15% 进度, +24 引用)",
+          "replyEn": "Bibliography normalized cleanly; camera-ready check passed (+15%, +24 Cites)"
+        },
+        {
+          "labelZh": "顺带检查全文图表引用与交叉链接",
+          "labelEn": "Audit all figure refs and hyperref links together",
+          "effect": {
+            "stars": 24,
+            "exp": 230
+          },
+          "replyZh": "消除了两处悬空引用，终稿 PDF 质量拉满 (+24✦, +230 EXP)",
+          "replyEn": "Fixed two dangling refs; final PDF verified clean (+24✦, +230 EXP)"
+        }
+      ]
+    },
+    {
+      "id": "acad_supp_release",
+      "track": "academia",
+      "fromZh": "GitHub · 开源仓库",
+      "fromEn": "GitHub · Release Checklist",
+      "subjectZh": "预印本上线后收到首个社区复现 PR",
+      "subjectEn": "First External Reproduction PR Opened",
+      "bodyZh": "一位外部研究者提了 PR 修复 Windows 路径分隔符问题，并附带了测试日志。",
+      "bodyEn": "An external researcher submitted a PR fixing Windows path handling with test logs.",
+      "choices": [
+        {
+          "labelZh": "审查合并 PR 并补充跨平台 CI 矩阵",
+          "labelEn": "Review, merge PR, and add cross-platform CI matrix",
+          "effect": {
+            "stars": 28,
+            "exp": 210,
+            "rep": 34
+          },
+          "replyZh": "社区反响热烈，三端测试全绿通过 (+28✦, +34 引用)",
+          "replyEn": "PR merged with full Win/macOS/Linux CI passing (+28✦, +34 Cites)"
+        },
+        {
+          "labelZh": "在 README 补充快速复现与环境锁定指南",
+          "labelEn": "Add quick-repro guide and pinned lockfile to README",
+          "effect": {
+            "stars": 20,
+            "exp": 180,
+            "projectBoostPct": 0.18
+          },
+          "replyZh": "仓库文档一目了然，复现 Issue 明显减少 (+18% 进度, +20✦)",
+          "replyEn": "Clear repro docs cut setup friction sharply (+18%, +20✦)"
+        }
+      ]
+    },
+    {
+      "id": "ind_dependabot_cve",
+      "track": "industry",
+      "fromZh": "Security · 依赖扫描",
+      "fromEn": "Security · Dependency Alert",
+      "subjectZh": "传递依赖检出高危 CVE 公告",
+      "subjectEn": "High-Severity Transitive CVE Detected",
+      "bodyZh": "安全扫描在底层序列化库中标记了一个原型污染漏洞，发版前需明确处置方案。",
+      "bodyEn": "Scanner flagged a prototype pollution CVE in a transitive parser before release.",
+      "choices": [
+        {
+          "labelZh": "升级主依赖并跑完整回归测试集",
+          "labelEn": "Upgrade dependency and run full regression suite",
+          "effect": {
+            "stars": 26,
+            "exp": 200,
+            "rep": 30,
+            "projectBoostPct": 0.14
+          },
+          "replyZh": "零破坏性升级完成，安全看板全绿 (+26✦, +30 声望)",
+          "replyEn": "Clean upgrade verified with zero regressions (+26✦, +30 Rep)"
+        },
+        {
+          "labelZh": "先锁定安全补丁版本并加入输入白名单校验",
+          "labelEn": "Pin patched minor version and add strict input validation",
+          "effect": {
+            "stars": 20,
+            "exp": 230,
+            "overclockSec": 20
+          },
+          "replyZh": "缓解措施 10 分钟上线，发布窗口未受影响 (20s 2× 过载)",
+          "replyEn": "Mitigation shipped in 10 minutes with no release delay (20s Boost)"
+        }
+      ]
+    },
+    {
+      "id": "ind_webhook_storm",
+      "track": "industry",
+      "fromZh": "Billing · 回调监控",
+      "fromEn": "Billing · Webhook Monitor",
+      "subjectZh": "支付回调队列出现重试风暴",
+      "subjectEn": "Payment Webhook Retry Spike",
+      "bodyZh": "上游网关短暂抖动后重放了一批事件，部分消费端缺少幂等键保护。",
+      "bodyEn": "Upstream gateway replayed a batch of events after a brief blip; some consumers lack idempotency keys.",
+      "choices": [
+        {
+          "labelZh": "补全事件幂等表与死信队列重试退避",
+          "labelEn": "Add idempotency keys and exponential backoff DLQ",
+          "effect": {
+            "stars": 28,
+            "exp": 210,
+            "rep": 34
+          },
+          "replyZh": "重复事件 100% 安全去重，账务零差错 (+28✦, +34 声望)",
+          "replyEn": "Duplicate webhooks safely deduplicated with zero billing drift (+28✦, +34 Rep)"
+        },
+        {
+          "labelZh": "先限流回放速度再逐批核对状态机",
+          "labelEn": "Throttle replay rate and reconcile state machine batches",
+          "effect": {
+            "stars": 20,
+            "exp": 185,
+            "projectBoostPct": 0.18
+          },
+          "replyZh": "队列平稳消化完毕，系统负载迅速回落 (+18% 进度, +20✦)",
+          "replyEn": "Backlog drained smoothly with stable load (+18%, +20✦)"
+        }
+      ]
+    },
+    {
+      "id": "ind_redis_eviction",
+      "track": "industry",
+      "fromZh": "Infra · 缓存指标",
+      "fromEn": "Infra · Cache Metrics",
+      "subjectZh": "Redis 缓存命中率从 96% 跌至 74%",
+      "subjectEn": "Redis Cache Hit Ratio Dropped to 74%",
+      "bodyZh": "新上线接口写入了未设 TTL 的大对象，导致热点 Key 被 LRU 提前驱逐。",
+      "bodyEn": "A new endpoint cached large payloads without TTL, evicting hot keys under LRU.",
+      "choices": [
+        {
+          "labelZh": "压缩载荷结构并补齐分级 TTL 策略",
+          "labelEn": "Trim payload schema and enforce tiered TTL policy",
+          "effect": {
+            "stars": 24,
+            "exp": 200,
+            "projectBoostPct": 0.16,
+            "rep": 22
+          },
+          "replyZh": "命中率回升至 97.2%，数据库 CPU 立降一半 (+16% 进度, +22 声望)",
+          "replyEn": "Hit rate recovered to 97.2% and DB CPU halved (+16%, +22 Rep)"
+        },
+        {
+          "labelZh": "隔离大对象命名空间并开启慢日志告警",
+          "labelEn": "Isolate keyspace and enable big-key telemetry alerts",
+          "effect": {
+            "stars": 22,
+            "exp": 220,
+            "overclockSec": 20
+          },
+          "replyZh": "热点路径彻底解耦，响应耗时恢复平稳 (20s 2× 过载)",
+          "replyEn": "Hot path isolated cleanly; latency stabilized (20s Boost)"
+        }
+      ]
+    },
+    {
+      "id": "ind_terraform_lock",
+      "track": "industry",
+      "fromZh": "DevOps · IaC 流水线",
+      "fromEn": "DevOps · IaC Pipeline",
+      "subjectZh": "生产环境 Terraform State 锁未释放",
+      "subjectEn": "Production Terraform State Lock Held",
+      "bodyZh": "上一个中断的 CI Runner 留下了状态锁，当前基础设施变更计划被阻塞。",
+      "bodyEn": "An interrupted CI runner left a state lock active, blocking the pending infra plan.",
+      "choices": [
+        {
+          "labelZh": "核对远程资源状态无漂移后安全解锁重跑",
+          "labelEn": "Verify zero drift against live cloud state, then unlock",
+          "effect": {
+            "stars": 22,
+            "exp": 190,
+            "projectBoostPct": 0.18
+          },
+          "replyZh": "Plan 差异清晰可控，变更平稳应用 (+18% 进度, +22✦)",
+          "replyEn": "Zero drift confirmed; infra plan applied cleanly (+18%, +22✦)"
+        },
+        {
+          "labelZh": "给流水线加上只读 Plan 预览与超时保护",
+          "labelEn": "Add read-only plan preview and lock timeout guard",
+          "effect": {
+            "stars": 26,
+            "exp": 210,
+            "rep": 26
+          },
+          "replyZh": "后续部署不再盲跑，团队发布信心大增 (+26✦, +26 声望)",
+          "replyEn": "Read-only plan guardrails shipped for all future deploys (+26✦, +26 Rep)"
+        }
+      ]
+    },
+    {
+      "id": "ind_cold_start_p99",
+      "track": "industry",
+      "fromZh": "Observability · APM",
+      "fromEn": "Observability · APM Trace",
+      "subjectZh": "冷启动导致边缘函数 P99 延迟回退",
+      "subjectEn": "Cold-Start P99 Latency Regression",
+      "bodyZh": "新引入的 SDK 使打包体积涨了 4.2MB，边缘节点首次响应耗时增加 320ms。",
+      "bodyEn": "A new SDK added 4.2MB to the bundle, adding 320ms to cold-start P99 latency.",
+      "choices": [
+        {
+          "labelZh": "启用 Tree-Shaking 并改为按需懒加载",
+          "labelEn": "Enable tree-shaking and lazy-load heavy modules",
+          "effect": {
+            "stars": 28,
+            "exp": 220,
+            "rep": 28,
+            "projectBoostPct": 0.15
+          },
+          "replyZh": "包体瘦身 78%，P99 延迟刷新历史新低 (+15% 进度, +28✦)",
+          "replyEn": "Bundle cut by 78%; P99 latency reached a new low (+15%, +28✦)"
+        },
+        {
+          "labelZh": "加设包体预算门禁，超标自动拦截 PR",
+          "labelEn": "Enforce bundle-size budget check in CI",
+          "effect": {
+            "stars": 20,
+            "exp": 240,
+            "overclockSec": 22
+          },
+          "replyZh": "性能防线自动化落地，同类回退不再复发 (22s 2× 过载)",
+          "replyEn": "Automated bundle budget prevents future regressions (22s Boost)"
+        }
+      ]
+    },
+    {
+      "id": "ind_soc2_evidence",
+      "track": "industry",
+      "fromZh": "Compliance · 审计协同",
+      "fromEn": "Compliance · Audit Prep",
+      "subjectZh": "SOC2 Type II 季度证据抽检通知",
+      "subjectEn": "Quarterly SOC2 Type II Evidence Request",
+      "bodyZh": "审计方需要近 90 天的变更审批记录、密钥轮换日志与权限复核清单。",
+      "bodyEn": "Auditors requested 90 days of change approvals, key rotation logs, and access reviews.",
+      "choices": [
+        {
+          "labelZh": "写脚本自动从 Git 与 IAM 导出结构化证据包",
+          "labelEn": "Script automated evidence export from Git & IAM logs",
+          "effect": {
+            "stars": 30,
+            "exp": 220,
+            "rep": 36
+          },
+          "replyZh": "证据包一次通过零补件，大客户签约顺利放行 (+30✦, +36 声望)",
+          "replyEn": "Audit bundle accepted with zero follow-ups (+30✦, +36 Rep)"
+        },
+        {
+          "labelZh": "同步配置月度权限自动巡检任务",
+          "labelEn": "Schedule automated monthly access review checks",
+          "effect": {
+            "stars": 22,
+            "exp": 195,
+            "projectBoostPct": 0.2
+          },
+          "replyZh": "合规流程彻底自动化，后续季度省心省力 (+20% 进度, +22✦)",
+          "replyEn": "Compliance reviews now run on autopilot (+20%, +22✦)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "activePreset": "marathon",
+  "presets": {
+    "marathon": {
+      "expCurve": {
+        "base": 180,
+        "exponent": 1.48,
+        "midStartLevel": 15,
+        "midSlope": 0.025,
+        "lateStartLevel": 45,
+        "lateSlope": 0.045,
+        "maxLevelBeforeAscend": 99
+      },
+      "spawnTiming": {
+        "idleSpawnMs": 18000,
+        "activeBaseSpawnMs": 12000,
+        "minActiveSpawnMs": 3800,
+        "hookStarCooldownMs": 3800,
+        "maxOnScreen": 8,
+        "overclockMult": 0.76,
+        "antigravityMult": 0.56,
+        "minAntigravitySpawnMs": 950
+      },
+      "idler": {
+        "synergyMatchMult": 1.5,
+        "stopTurnBonusWork": 14,
+        "maxUnreadInbox": 5
+      }
+    },
+    "standard": {
+      "expCurve": {
+        "base": 95,
+        "exponent": 1.32,
+        "midStartLevel": 25,
+        "midSlope": 0.012,
+        "lateStartLevel": 65,
+        "lateSlope": 0.02,
+        "maxLevelBeforeAscend": 99
+      },
+      "spawnTiming": {
+        "idleSpawnMs": 15000,
+        "activeBaseSpawnMs": 9500,
+        "minActiveSpawnMs": 2800,
+        "hookStarCooldownMs": 3000,
+        "maxOnScreen": 10,
+        "overclockMult": 0.72,
+        "antigravityMult": 0.5,
+        "minAntigravitySpawnMs": 750
+      },
+      "idler": {
+        "synergyMatchMult": 1.5,
+        "stopTurnBonusWork": 16,
+        "maxUnreadInbox": 5
+      }
+    },
+    "fast": {
+      "expCurve": {
+        "base": 55,
+        "exponent": 1.18,
+        "midStartLevel": 30,
+        "midSlope": 0.008,
+        "lateStartLevel": 70,
+        "lateSlope": 0.012,
+        "maxLevelBeforeAscend": 99
+      },
+      "spawnTiming": {
+        "idleSpawnMs": 10000,
+        "activeBaseSpawnMs": 6800,
+        "minActiveSpawnMs": 1800,
+        "hookStarCooldownMs": 2000,
+        "maxOnScreen": 14,
+        "overclockMult": 0.65,
+        "antigravityMult": 0.44,
+        "minAntigravitySpawnMs": 550
+      },
+      "idler": {
+        "synergyMatchMult": 1.5,
+        "stopTurnBonusWork": 26,
+        "maxUnreadInbox": 5
+      }
+    }
+  },
+  "prestige": {
+    "expMultPerEpoch": 0.3,
+    "starMultPerEpoch": 0.15,
+    "workMultPerEpoch": 0.25
+  },
+  "clicker": {
+    "starBaseExp": { "soft": 6, "surge": 16, "gold": 45 },
+    "starBaseStars": { "soft": 1, "surge": 2, "gold": 4 },
+    "starProjectFuel": { "soft": 3, "surge": 7, "gold": 18 },
+    "precisionCritMult": 1.5,
+    "comboStep": 0.08,
+    "comboMaxSteps": 12,
+    "overclockExpMult": 2.0,
+    "overclockStarMult": 1.25,
+    "eventRewards": {
+      "bug": { "exp": 90, "stars": 6, "fuel": 32 },
+      "overclock": { "exp": 35, "stars": 3, "fuel": 16 },
+      "harvest": { "exp": 130, "stars": 8, "fuel": 42 }
+    }
+  },
+  "upgrades": {
+    "magnet": {
+      "baseCost": 18,
+      "costGrowth": 2.15,
+      "maxLevel": 10,
+      "baseRadius": 58,
+      "radiusPerLevel": 18,
+      "basePullSpeed": 95,
+      "pullSpeedPerLevel": 24
+    },
+    "refraction": {
+      "baseCost": 20,
+      "costGrowth": 1.78,
+      "maxLevel": 25,
+      "expMultPerLevel": 0.2
+    },
+    "antigravity": {
+      "baseCost": 30,
+      "costGrowth": 2.05,
+      "maxLevel": 15,
+      "baseChance": 0.18,
+      "chancePerLevel": 0.04,
+      "maxChance": 0.6,
+      "baseDuration": 8.0,
+      "durationPerLevel": 0.8,
+      "maxDuration": 18.0,
+      "baseExpMult": 2.0,
+      "expMultPerLevel": 0.3,
+      "baseStarMult": 1.25,
+      "starMultPerLevel": 0.08,
+      "baseSpeed": 1.45,
+      "speedPerLevel": 0.08,
+      "baseCooldown": 26.0,
+      "cooldownReductionPerLevel": 1.2,
+      "minCooldown": 10.0
+    },
+    "collector": {
+      "baseCost": 28,
+      "costGrowth": 2.1,
+      "maxLevel": 10,
+      "baseIntervalMs": 9500,
+      "intervalReductionMs": 650,
+      "minIntervalMs": 3600,
+      "baseYield": 0.7,
+      "yieldPerLevel": 0.03,
+      "maxYield": 0.97
+    }
+  },
+  "loadout": {
+    "maxRuleSlots": 3,
+    "maxMcpSlots": 3,
+    "ruleForgeCostStars": 28,
+    "ruleForge5CostStars": 125,
+    "ruleForgeCostCurrency": 1,
+    "rarityWeights": {
+      "common": 46,
+      "rare": 32,
+      "epic": 16,
+      "legendary": 6
+    }
+  },
+  "mechanics": {
+    "starSplit": {
+      "icon": "✦",
+      "zh": "星芒裂变",
+      "en": "Star Split",
+      "descZh": "精准点击金星时裂变出 2 颗额外星芒",
+      "descEn": "Precision-clicking a Gold Star splits off 2 bonus stars",
+      "splitCount": 2
+    },
+    "bugOverclock": {
+      "icon": "⚡",
+      "zh": "Bug 净化超频",
+      "en": "Bug Purge Overclock",
+      "descZh": "拍扁报错 Bug 自动激活 12 秒 2× 超频",
+      "descEn": "Squashing a Bug automatically triggers 12s of 2× Overclock",
+      "overclockSec": 12
+    },
+    "harvestResonance": {
+      "icon": "↑",
+      "zh": "收菜反重力共鸣",
+      "en": "Harvest Resonance",
+      "descZh": "点击彩色收菜星立即触发 ↑ Antigravity 升星模式",
+      "descEn": "Claiming the Gemini Harvest Beacon immediately triggers Antigravity",
+      "minDurationSec": 8
+    },
+    "botCrit": {
+      "icon": "🤖",
+      "zh": "巡航暴击协议",
+      "en": "Orbit Crit Protocol",
+      "descZh": "星轨巡航代理捕获升级为 100% 精准暴击收益",
+      "descEn": "Orbit Agent rescue catches upgrade to full 100% precision-crit yield",
+      "critMult": 1.5
+    },
+    "domainSplash": {
+      "icon": "🌊",
+      "zh": "跨域并行溅射",
+      "en": "Cross-Domain Splash",
+      "descZh": "Agent 工具同步为当前最紧缺环节额外溅射 +35% 进度",
+      "descEn": "Agent tools also splash +35% work into the most-needed project stage",
+      "splashRatio": 0.35
+    }
+  }
+}

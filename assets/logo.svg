@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ea8ff" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#5b8cff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#5b8cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="starGrad" x1="18%" y1="12%" x2="86%" y2="88%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="48%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#5b8cff"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="#0d1017" stroke="#2a3245" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="42" fill="url(#glow)"/>
+  <path d="M64 24 C66.5 47 81 61.5 104 64 C81 66.5 66.5 81 64 104 C61.5 81 47 66.5 24 64 C47 61.5 61.5 47 64 24 Z" fill="url(#starGrad)"/>
+  <path d="M92 31 C93.2 37.5 96.5 40.8 103 42 C96.5 43.2 93.2 46.5 92 53 C90.8 46.5 87.5 43.2 81 42 C87.5 40.8 90.8 37.5 92 31 Z" fill="url(#accentGold)"/>
+</svg>
