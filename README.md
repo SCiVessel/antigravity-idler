@@ -55,7 +55,7 @@ Then enable or refresh `vibe-idle` under **Plugins → VIBE // IDLE**.
 
 ## In action
 
-https://github.com/user-attachments/assets/e62bef7f-40cd-4c76-a32a-45760d00b61e
+https://github.com/user-attachments/assets/b2fba9e2-75fe-4a0f-8faa-5ba9d66a648f
 
 <p align="center">
   <sub><sub><sup>DIRECTED BY</sup> SCienceVessel &nbsp;·&nbsp; <sup>DIRECTOR OF PHOTOGRAPHY</sup> GPT-Skydive &nbsp;·&nbsp; <sup>EDITED BY &amp; SPECIAL APPEARANCE</sup> Gemini-Neon</sub></sub>

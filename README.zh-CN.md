@@ -55,7 +55,7 @@ agy plugin install https://github.com/SCiVessel/antigravity-idler
 
 ## 实机小剧场
 
-https://github.com/user-attachments/assets/e62bef7f-40cd-4c76-a32a-45760d00b61e
+https://github.com/user-attachments/assets/b2fba9e2-75fe-4a0f-8faa-5ba9d66a648f
 
 <p align="center">
   <sub><sub><sup>导演</sup> SCienceVessel &nbsp;·&nbsp; <sup>摄影指导</sup> GPT-Skydive &nbsp;·&nbsp; <sup>剪辑 · 友情出演</sup> Gemini-Neon</sub></sub>
